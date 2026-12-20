@@ -20,3 +20,11 @@ Prepared with AI assistance under Rasel Mahmud's direction and review. It is off
 ## Licence
 
 Creative Commons Attribution 4.0 International (CC BY 4.0). Free to copy and share with credit. Not for sale.
+
+## Free book
+
+The complete book, free for everyone — also on [Google Drive](https://drive.google.com/drive/folders/1rMgwrCQZ1_GOq6Mt1XHf_3iXgQewW4lc):
+
+- `books/The-Holy-Quran-English.pdf` — Arabic, transliteration and English, A4
+- `books/The-Quran-Bengali-Readers-Printable.pdf` — Bengali readers edition
+- `books/The-Quran-Arabic-Bengali-Transliteration-Bangla-English-A4.pdf` — Arabic, Bengali transliteration, Bangla and English, A4
