@@ -1,0 +1,739 @@
+{
+  "metadata": {
+    "title": "Duas from the Quran",
+    "date": "2026-11-28",
+    "sources": "arabic.json (Uthmani text, Hafs), ashi.json (Ashi's English), ashi_bengali.json (Ashi's modern Bengali)",
+    "total_duas": 104,
+    "notes": "Every verse of the Quran (6,236) was scanned; the list holds every verse that is itself a supplication addressed to Allah. It includes pleas spoken by prophets, believers and angels, and also direct pleas addressed to Allah spoken by others (the guilty, the people of the Fire, Iblis) — titles name the speaker where the text makes it clear. Ranges join the full text of each verse in the range. 3:192 is included between 3:191 and 3:193–194."
+  },
+  "duas": [
+    {
+      "ref": "1:5–7",
+      "title": "A dua for guidance to the straight path",
+      "arabic": "إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ\nٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ\nصِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ",
+      "english": "You alone we worship, and You alone we ask for help.\nGuide us to the straight path.\nThe path of those You have blessed — not of those who earned Your anger, nor of those who went astray.",
+      "bengali": "শুধু তোমারই ইবাদত করি আমরা, আর শুধু তোমার কাছেই সাহায্য চাই।\nআমাদের সোজা পথে চালাও।\nতাদের পথ, যাদের উপর তুমি অনুগ্রহ করেছ; তাদের পথ নয়, যাদের উপর তোমার ক্রোধ নেমেছে, আর পথভ্রষ্টদেরও নয়।"
+    },
+    {
+      "ref": "2:67",
+      "title": "Seeking refuge in Allah from being among the ignorant",
+      "arabic": "وَإِذۡ قَالَ مُوسَىٰ لِقَوۡمِهِۦٓ إِنَّ ٱللَّهَ يَأۡمُرُكُمۡ أَن تَذۡبَحُواْ بَقَرَةࣰۖ قَالُوٓاْ أَتَتَّخِذُنَا هُزُوࣰ اۖ قَالَ أَعُوذُ بِٱللَّهِ أَنۡ أَكُونَ مِنَ ٱلۡجَٰهِلِينَ",
+      "english": "When Musa said to his people, 'Allah commands you to sacrifice a cow,' they said, 'Are you making a joke of us?' He said, 'I seek refuge in Allah from being among the ignorant.'",
+      "bengali": "আর যখন মূসা তার সম্প্রদায়কে বলল, নিশ্চয়ই আল্লাহ তোমাদের একটি গরু জবাই করার আদেশ দিচ্ছেন, তারা বলল, তুমি কি আমাদের সঙ্গে ঠাট্টা করছ? তিনি বললেন, আমি আল্লাহর কাছে আশ্রয় চাই, যাতে আমি অজ্ঞদের অন্তর্ভুক্ত না হই।"
+    },
+    {
+      "ref": "2:126",
+      "title": "Ibrahim's dua for a safe land and provision",
+      "arabic": "وَإِذۡ قَالَ إِبۡرَٰهِـۧمُ رَبِّ ٱجۡعَلۡ هَٰذَا بَلَدًا ءَامِنࣰ ا وَٱرۡزُقۡ أَهۡلَهُۥ مِنَ ٱلثَّمَرَٰتِ مَنۡ ءَامَنَ مِنۡهُم بِٱللَّهِ وَٱلۡيَوۡمِ ٱلۡأٓخِرِۚ قَالَ وَمَن كَفَرَ فَأُمَتِّعُهُۥ قَلِيلࣰ ا ثُمَّ أَضۡطَرُّهُۥٓ إِلَىٰ عَذَابِ ٱلنَّارِۖ وَبِئۡسَ ٱلۡمَصِيرُ",
+      "english": "When Ibrahim said, 'My Lord, make this a safe land, and provide its people with fruits — those of them who believe in Allah and the Last Day,' He said, 'And whoever disbelieves, I will give him a little enjoyment, then I will drive him to the punishment of the Fire. What a terrible destination!'",
+      "bengali": "আর যখন ইব্রাহীম বলল, হে আমার প্রতিপালক! এই শহরকে নিরাপদ বানাও, আর এর বাসিন্দাদের ফলমূল দিয়ে রিজিক দাও — তাদের, যারা আল্লাহ ও শেষ দিনের উপর ঈমান এনেছে। তিনি বললেন, আর যে অবিশ্বাস করেছে, তাকেও আমি অল্প কিছুদিন ভোগ করতে দেব, তারপর তাকে আগুনের শাস্তির দিকে ঠেলে দেব; আর সেটা কতই না খারাপ ঠিকানা!"
+    },
+    {
+      "ref": "2:127–128",
+      "title": "Ibrahim and Ismail's dua for acceptance and submission",
+      "arabic": "وَإِذۡ يَرۡفَعُ إِبۡرَٰهِـۧمُ ٱلۡقَوَاعِدَ مِنَ ٱلۡبَيۡتِ وَإِسۡمَٰعِيلُ رَبَّنَا تَقَبَّلۡ مِنَّآۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلۡعَلِيمُ\nرَبَّنَا وَٱجۡعَلۡنَا مُسۡلِمَيۡنِ لَكَ وَمِن ذُرِّيَّتِنَآ أُمَّةࣰ مُّسۡلِمَةࣰ لَّكَ وَأَرِنَا مَنَاسِكَنَا وَتُبۡ عَلَيۡنَآۖ إِنَّكَ أَنتَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+      "english": "When Ibrahim and Ismail were raising the foundations of the House, 'Our Lord, accept this from us. You are the All-Hearing, the All-Knowing.'\n'Our Lord, make us submit to You, and from our descendants a community that submits to You. Show us our rites, and accept our repentance. You are the One who accepts repentance, the Most Merciful.'",
+      "bengali": "আর যখন ইব্রাহীম ও ইসমাঈল ঘরের ভিত্তি তুলছিল — হে আমাদের প্রতিপালক! আমাদের কাছ থেকে এটা কবুল করো; নিশ্চয়ই আপনিই সর্বশ্রোতা, সর্বজ্ঞ।\nহে আমাদের প্রতিপালক! আমাদের দুজনকে আপনার অনুগত বানান, আর আমাদের সন্তানদের মধ্য থেকে আপনার অনুগত একটি জাতি বানান, আর আমাদের ইবাদতের নিয়মগুলো দেখিয়ে দিন, আর আমাদের তওবা কবুল করুন; নিশ্চয়ই আপনিই তওবা কবুলকারী, পরম দয়ালু।"
+    },
+    {
+      "ref": "2:129",
+      "title": "Ibrahim's dua for a messenger among their descendants",
+      "arabic": "رَبَّنَا وَٱبۡعَثۡ فِيهِمۡ رَسُولࣰ ا مِّنۡهُمۡ يَتۡلُواْ عَلَيۡهِمۡ ءَايَٰتِكَ وَيُعَلِّمُهُمُ ٱلۡكِتَٰبَ وَٱلۡحِكۡمَةَ وَيُزَكِّيهِمۡۖ إِنَّكَ أَنتَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+      "english": "'Our Lord, send among them a messenger from them who will recite Your signs to them, teach them the Book and wisdom, and purify them. You are the Mighty, the Wise.'",
+      "bengali": "হে আমাদের প্রতিপালক! তাদের মধ্যে তাদেরই মধ্য থেকে একজন রাসুল পাঠান, যিনি তাদের আপনার আয়াতগুলো পড়ে শোনাবেন, আর তাদের কিতাব ও হিকমত শেখাবেন, আর তাদের পবিত্র করবেন; নিশ্চয়ই আপনিই পরাক্রমশালী, প্রজ্ঞাময়।"
+    },
+    {
+      "ref": "2:200",
+      "title": "A dua for good in this world",
+      "arabic": "فَإِذَا قَضَيۡتُم مَّنَٰسِكَكُمۡ فَٱذۡكُرُواْ ٱللَّهَ كَذِكۡرِكُمۡ ءَابَآءَكُمۡ أَوۡ أَشَدَّ ذِكۡرࣰ اۗ فَمِنَ ٱلنَّاسِ مَن يَقُولُ رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا وَمَا لَهُۥ فِي ٱلۡأٓخِرَةِ مِنۡ خَلَٰقࣲ‏",
+      "english": "When you finish your rites, remember Allah as you used to remember your fathers — or even more. Some people say, 'Our Lord, give us in this world,' and they have no share in the Hereafter.",
+      "bengali": "তারপর যখন তোমরা তোমাদের হজের কাজগুলো শেষ করো, তখন আল্লাহকে স্মরণ করো, যেমন তোমরা তোমাদের বাপ-দাদাদের স্মরণ করতে, কিংবা আরও বেশি করে। মানুষের মধ্যে এমন কেউ আছে, যে বলে, হে আমাদের প্রতিপালক! আমাদের দুনিয়ায় দাও, আর আখিরাতে তার কোনো অংশ নেই।"
+    },
+    {
+      "ref": "2:201",
+      "title": "A dua for good in this world and the Hereafter",
+      "arabic": "وَمِنۡهُم مَّن يَقُولُ رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا حَسَنَةࣰ وَفِي ٱلۡأٓخِرَةِ حَسَنَةࣰ وَقِنَا عَذَابَ ٱلنَّارِ",
+      "english": "And some say, 'Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.'",
+      "bengali": "আর তাদের মধ্যে এমন কেউ আছে, যে বলে, হে আমাদের প্রতিপালক! আমাদের দুনিয়ায় ভালো দাও, আর আখিরাতেও ভালো দাও, আর আমাদের আগুনের শাস্তি থেকে রক্ষা করো।"
+    },
+    {
+      "ref": "2:250",
+      "title": "A dua for patience, firm feet and help against the disbelievers",
+      "arabic": "وَلَمَّا بَرَزُواْ لِجَالُوتَ وَجُنُودِهِۦ قَالُواْ رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرࣰ ا وَثَبِّتۡ أَقۡدَامَنَا وَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ",
+      "english": "When they faced Goliath and his army, they said, 'Our Lord, pour patience upon us, make our feet firm, and help us against the disbelieving people.'",
+      "bengali": "আর যখন তারা জালুত ও তার সৈন্যদের সামনে এলো, তারা বলল, হে আমাদের প্রতিপালক! আমাদের উপর ধৈর্য ঢেলে দিন, আমাদের পা শক্ত করে দিন, আর অবিশ্বাসী সম্প্রদায়ের বিরুদ্ধে আমাদের সাহায্য করুন।"
+    },
+    {
+      "ref": "2:260",
+      "title": "Ibrahim's request to see how Allah gives life to the dead",
+      "arabic": "وَإِذۡ قَالَ إِبۡرَٰهِـۧمُ رَبِّ أَرِنِي كَيۡفَ تُحۡيِ ٱلۡمَوۡتَىٰۖ قَالَ أَوَلَمۡ تُؤۡمِنۖ قَالَ بَلَىٰ وَلَٰكِن لِّيَطۡمَئِنَّ قَلۡبِيۖ قَالَ فَخُذۡ أَرۡبَعَةࣰ مِّنَ ٱلطَّيۡرِ فَصُرۡهُنَّ إِلَيۡكَ ثُمَّ ٱجۡعَلۡ عَلَىٰ كُلِّ جَبَلࣲ مِّنۡهُنَّ جُزۡءࣰ ا ثُمَّ ٱدۡعُهُنَّ يَأۡتِينَكَ سَعۡيࣰ اۚ وَٱعۡلَمۡ أَنَّ ٱللَّهَ عَزِيزٌ حَكِيمࣱ‏",
+      "english": "When Ibrahim said, 'My Lord, show me how You give life to the dead,' He said, 'Do you not believe?' He said, 'Yes, but so that my heart may be at rest.' He said, 'Take four birds, train them to come to you, then place a part of each on every hill, then call them — they will come to you swiftly. And know that Allah is Mighty, Wise.'",
+      "bengali": "আর যখন ইব্রাহীম বলল, হে আমার প্রতিপালক! আমাকে দেখান, আপনি মৃতদের কীভাবে জীবিত করেন, তিনি বললেন, তুমি কি ঈমান আনোনি? সে বলল, এনেছি, কিন্তু যাতে আমার অন্তর প্রশান্ত হয়। তিনি বললেন, তাহলে চারটি পাখি নাও, আর সেগুলোকে নিজের কাছে পোষ মানাও, তারপর প্রত্যেক পাহাড়ের উপর সেগুলোর একটা অংশ রাখো, তারপর সেগুলোকে ডাকো; সেগুলো দ্রুত তোমার কাছে আসবে। আর জেনে রাখো যে আল্লাহ পরাক্রমশালী, প্রজ্ঞাময়।"
+    },
+    {
+      "ref": "2:285",
+      "title": "A dua for forgiveness: 'Forgive us, our Lord'",
+      "arabic": "ءَامَنَ ٱلرَّسُولُ بِمَآ أُنزِلَ إِلَيۡهِ مِن رَّبِّهِۦ وَٱلۡمُؤۡمِنُونَۚ كُلٌّ ءَامَنَ بِٱللَّهِ وَمَلَٰٓئِكَتِهِۦ وَكُتُبِهِۦ وَرُسُلِهِۦ لَا نُفَرِّقُ بَيۡنَ أَحَدࣲ مِّن رُّسُلِهِۦۚ وَقَالُواْ سَمِعۡنَا وَأَطَعۡنَاۖ غُفۡرَانَكَ رَبَّنَا وَإِلَيۡكَ ٱلۡمَصِيرُ",
+      "english": "The Messenger believes in what was sent down to him from his Lord, and so do the believers. Each believes in Allah, His angels, His books, and His messengers. 'We make no distinction between any of His messengers.' And they say, 'We hear and we obey. Forgive us, our Lord, and to You is the return.'",
+      "bengali": "রাসুল তাঁর প্রতিপালকের পক্ষ থেকে তাঁর উপর যা নাজিল হয়েছে, তাতে ঈমান এনেছেন, আর মুমিনরাও। সবাই আল্লাহ, তাঁর ফেরেশতা, তাঁর কিতাব ও তাঁর রাসুলদের উপর ঈমান এনেছে। আমরা তাঁর রাসুলদের কারো মধ্যে পার্থক্য করি না। আর তারা বলল, আমরা শুনলাম আর মেনে নিলাম। হে আমাদের প্রতিপালক! আপনার ক্ষমা চাই, আর আপনার কাছেই ফিরে যাওয়া।"
+    },
+    {
+      "ref": "2:286",
+      "title": "The closing dua of Al-Baqarah: pardon, forgiveness and mercy",
+      "arabic": "لَا يُكَلِّفُ ٱللَّهُ نَفۡسًا إِلَّا وُسۡعَهَاۚ لَهَا مَا كَسَبَتۡ وَعَلَيۡهَا مَا ٱكۡتَسَبَتۡۗ رَبَّنَا لَا تُؤَاخِذۡنَآ إِن نَّسِينَآ أَوۡ أَخۡطَأۡنَاۚ رَبَّنَا وَلَا تَحۡمِلۡ عَلَيۡنَآ إِصۡرࣰ ا كَمَا حَمَلۡتَهُۥ عَلَى ٱلَّذِينَ مِن قَبۡلِنَاۚ رَبَّنَا وَلَا تُحَمِّلۡنَا مَا لَا طَاقَةَ لَنَا بِهِۦۖ وَٱعۡفُ عَنَّا وَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَآۚ أَنتَ مَوۡلَىٰنَا فَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ",
+      "english": "Allah does not burden a soul beyond what it can bear. It will have what it earned, and against it will be what it earned. 'Our Lord, do not hold us to account if we forget or make a mistake. Our Lord, do not place on us a burden as You placed on those before us. Our Lord, do not burden us with what we have no strength to bear. Pardon us, forgive us, and have mercy on us. You are our Protector, so help us against the disbelieving people.'",
+      "bengali": "আল্লাহ কোনো প্রাণের উপর তার সাধ্যের বাইরে দায়িত্ব দেন না; সে যা উপার্জন করেছে, তা তারই, আর তার উপর যা এসেছে, তাও তারই। হে আমাদের প্রতিপালক! আমরা ভুলে গেলে কিংবা ভুল করলে, আমাদের ধরবেন না। হে আমাদের প্রতিপালক! আমাদের উপর এমন ভারী বোঝা চাপাবেন না, যেমন আপনি আমাদের আগের লোকদের উপর চাপিয়েছিলেন। হে আমাদের প্রতিপালক! আমাদের উপর এমন বোঝা চাপাবেন না, যা বহন করার শক্তি আমাদের নেই। আর আমাদের ক্ষমা করুন, আমাদের মাফ করুন, আর আমাদের উপর দয়া করুন। আপনিই আমাদের অভিভাবক; তাই অবিশ্বাসী সম্প্রদায়ের বিরুদ্ধে আমাদের সাহায্য করুন।"
+    },
+    {
+      "ref": "3:8",
+      "title": "A dua not to let our hearts stray after guidance",
+      "arabic": "رَبَّنَا لَا تُزِغۡ قُلُوبَنَا بَعۡدَ إِذۡ هَدَيۡتَنَا وَهَبۡ لَنَا مِن لَّدُنكَ رَحۡمَةًۚ إِنَّكَ أَنتَ ٱلۡوَهَّابُ",
+      "english": "Our Lord, do not let our hearts stray after You have guided us, and grant us mercy from Yourself. You are the Ever-Giving.",
+      "bengali": "হে আমাদের রব! হেদায়েত দেওয়ার পর আমাদের অন্তরকে বাঁকা করে দিয়ো না। তোমার কাছ থেকে আমাদের রহমত দান করো। নিশ্চয়ই তুমিই মহান দাতা।"
+    },
+    {
+      "ref": "3:16",
+      "title": "A dua for forgiveness and protection from the Fire",
+      "arabic": "ٱلَّذِينَ يَقُولُونَ رَبَّنَآ إِنَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ ٱلنَّارِ",
+      "english": "Those who say: Our Lord, we have believed, so forgive us our sins and protect us from the punishment of the Fire —",
+      "bengali": "যারা বলে, ‘হে আমাদের রব! আমরা ঈমান এনেছি, তাই আমাদের পাপ ক্ষমা করো এবং আগুনের শাস্তি থেকে আমাদের বাঁচাও’—"
+    },
+    {
+      "ref": "3:26–27",
+      "title": "A dua of praise: Allah, Master of all sovereignty",
+      "arabic": "قُلِ ٱللَّهُمَّ مَٰلِكَ ٱلۡمُلۡكِ تُؤۡتِي ٱلۡمُلۡكَ مَن تَشَآءُ وَتَنزِعُ ٱلۡمُلۡكَ مِمَّن تَشَآءُ وَتُعِزُّ مَن تَشَآءُ وَتُذِلُّ مَن تَشَآءُۖ بِيَدِكَ ٱلۡخَيۡرُۖ إِنَّكَ عَلَىٰ كُلِّ شَيۡءࣲ قَدِيرࣱ‏\nتُولِجُ ٱلَّيۡلَ فِي ٱلنَّهَارِ وَتُولِجُ ٱلنَّهَارَ فِي ٱلَّيۡلِۖ وَتُخۡرِجُ ٱلۡحَيَّ مِنَ ٱلۡمَيِّتِ وَتُخۡرِجُ ٱلۡمَيِّتَ مِنَ ٱلۡحَيِّۖ وَتَرۡزُقُ مَن تَشَآءُ بِغَيۡرِ حِسَابࣲ‏",
+      "english": "Say: O Allah, Master of all sovereignty, You give sovereignty to whom You will and take it away from whom You will. You honour whom You will and humble whom You will. All good is in Your hand. You have power over all things.\nYou make the night pass into the day and the day pass into the night. You bring the living out of the dead and the dead out of the living, and You provide for whom You will without measure.",
+      "bengali": "বলো, ‘হে আল্লাহ! রাজত্বের মালিক! তুমি যাকে চাও রাজত্ব দাও, আর যার কাছ থেকে চাও রাজত্ব কেড়ে নাও। তুমি যাকে চাও সম্মান দাও, আর যাকে চাও অপমান করো। সব কল্যাণ তোমারই হাতে। নিশ্চয়ই তুমি সবকিছুর ওপর ক্ষমতাবান।’\nতুমি রাতকে দিনের মধ্যে ঢুকিয়ে দাও, আর দিনকে রাতের মধ্যে ঢুকিয়ে দাও। তুমি মৃত থেকে জীবিতকে বের করো, আর জীবিত থেকে মৃতকে বের করো। আর তুমি যাকে চাও অপরিমিত রিজিক দাও।"
+    },
+    {
+      "ref": "3:35",
+      "title": "The wife of Imran's dedication and plea for acceptance",
+      "arabic": "إِذۡ قَالَتِ ٱمۡرَأَتُ عِمۡرَٰنَ رَبِّ إِنِّي نَذَرۡتُ لَكَ مَا فِي بَطۡنِي مُحَرَّرࣰ ا فَتَقَبَّلۡ مِنِّيٓۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلۡعَلِيمُ",
+      "english": "When the wife of Imran said: My Lord, I have dedicated what is in my womb to You, to be devoted to Your service. Accept it from me. You are the All-Hearing, the All-Knowing.",
+      "bengali": "যখন ইমরানের স্ত্রী বলল, ‘হে আমার রব! আমার গর্ভে যা আছে, তা আমি তোমার জন্য উৎসর্গ করার মানত করলাম। আমার কাছ থেকে তা কবুল করো। নিশ্চয়ই তুমি সবকিছু শোনো, সবকিছু জানো।’"
+    },
+    {
+      "ref": "3:36",
+      "title": "The wife of Imran's prayer of protection for Maryam and her children",
+      "arabic": "فَلَمَّا وَضَعَتۡهَا قَالَتۡ رَبِّ إِنِّي وَضَعۡتُهَآ أُنثَىٰ وَٱللَّهُ أَعۡلَمُ بِمَا وَضَعَتۡ وَلَيۡسَ ٱلذَّكَرُ كَٱلۡأُنثَىٰۖ وَإِنِّي سَمَّيۡتُهَا مَرۡيَمَ وَإِنِّيٓ أُعِيذُهَا بِكَ وَذُرِّيَّتَهَا مِنَ ٱلشَّيۡطَٰنِ ٱلرَّجِيمِ",
+      "english": "When she gave birth to her, she said: My Lord, I have given birth to a girl — and Allah knew best what she had given birth to — and the male is not like the female. I have named her Maryam, and I place her and her children under Your protection from Satan, the outcast.",
+      "bengali": "যখন সে সন্তান প্রসব করল, তখন বলল, ‘হে আমার রব! আমি তো মেয়ে সন্তান প্রসব করেছি’ — অথচ আল্লাহ ভালো করেই জানতেন সে কী প্রসব করেছে। আর ছেলে মেয়ের মতো নয়। ‘আমি তার নাম রাখলাম মারিয়াম। আমি তাকে ও তার সন্তানদের বিতাড়িত শয়তানের হাত থেকে তোমার আশ্রয়ে দিলাম।’"
+    },
+    {
+      "ref": "3:38",
+      "title": "Zakariya's dua for a good child",
+      "arabic": "هُنَالِكَ دَعَا زَكَرِيَّا رَبَّهُۥۖ قَالَ رَبِّ هَبۡ لِي مِن لَّدُنكَ ذُرِّيَّةࣰ طَيِّبَةًۖ إِنَّكَ سَمِيعُ ٱلدُّعَآءِ",
+      "english": "There Zakariya prayed to his Lord. He said: My Lord, grant me from Yourself a good child. You hear all prayer.",
+      "bengali": "সেখানেই জাকারিয়া তাঁর রবের কাছে দোয়া করলেন, ‘হে আমার রব! তোমার কাছ থেকে আমাকে পবিত্র সন্তান দান করো। নিশ্চয়ই তুমি দোয়া শোনো।’"
+    },
+    {
+      "ref": "3:41",
+      "title": "Zakariya's request for a sign",
+      "arabic": "قَالَ رَبِّ ٱجۡعَل لِّيٓ ءَايَةࣰۖ قَالَ ءَايَتُكَ أَلَّا تُكَلِّمَ ٱلنَّاسَ ثَلَٰثَةَ أَيَّامٍ إِلَّا رَمۡزࣰ اۗ وَٱذۡكُر رَّبَّكَ كَثِيرࣰ ا وَسَبِّحۡ بِٱلۡعَشِيِّ وَٱلۡإِبۡكَٰرِ",
+      "english": "He said: My Lord, give me a sign. He said: Your sign is that you will not speak to people for three days except by signs. Remember your Lord often, and glorify Him in the evening and the morning.",
+      "bengali": "তিনি বললেন, ‘হে আমার রব! আমাকে একটা নিদর্শন দাও।’ তিনি বললেন, ‘তোমার নিদর্শন হলো, তুমি তিন দিন মানুষের সঙ্গে কথা বলতে পারবে না — কেবল ইশারায়। আর তুমি তোমার রবকে বেশি বেশি স্মরণ করো এবং সকাল-সন্ধ্যায় তাঁর পবিত্রতা ঘোষণা করো।’"
+    },
+    {
+      "ref": "3:53",
+      "title": "The disciples' dua to be written among the witnesses",
+      "arabic": "رَبَّنَآ ءَامَنَّا بِمَآ أَنزَلۡتَ وَٱتَّبَعۡنَا ٱلرَّسُولَ فَٱكۡتُبۡنَا مَعَ ٱلشَّٰهِدِينَ",
+      "english": "Our Lord, we believe in what You have sent down, and we follow the Messenger. Write us down among the witnesses.",
+      "bengali": "‘হে আমাদের রব! তুমি যা নাজিল করেছ, আমরা তাতে ঈমান এনেছি এবং রাসুলের অনুসরণ করেছি। তাই আমাদের সাক্ষ্যদাতাদের সঙ্গে লিখে নাও।’"
+    },
+    {
+      "ref": "3:147",
+      "title": "A dua for forgiveness, firm steps and help against the disbelievers",
+      "arabic": "وَمَا كَانَ قَوۡلَهُمۡ إِلَّآ أَن قَالُواْ رَبَّنَا ٱغۡفِرۡ لَنَا ذُنُوبَنَا وَإِسۡرَافَنَا فِيٓ أَمۡرِنَا وَثَبِّتۡ أَقۡدَامَنَا وَٱنصُرۡنَا عَلَى ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ",
+      "english": "Their only words were: Our Lord, forgive us our sins and our excesses in our affairs, make our steps firm, and help us against the disbelievers.",
+      "bengali": "তাদের কথা ছিল কেবল এটুকুই: ‘হে আমাদের রব! আমাদের পাপ ও আমাদের কাজে বাড়াবাড়ি ক্ষমা করো, আমাদের পা সুদৃঢ় করো এবং কাফের কওমের বিরুদ্ধে আমাদের সাহায্য করো।’"
+    },
+    {
+      "ref": "3:191",
+      "title": "A dua for protection from the punishment of the Fire",
+      "arabic": "ٱلَّذِينَ يَذۡكُرُونَ ٱللَّهَ قِيَٰمࣰ ا وَقُعُودࣰ ا وَعَلَىٰ جُنُوبِهِمۡ وَيَتَفَكَّرُونَ فِي خَلۡقِ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ رَبَّنَا مَا خَلَقۡتَ هَٰذَا بَٰطِلࣰ ا سُبۡحَٰنَكَ فَقِنَا عَذَابَ ٱلنَّارِ",
+      "english": "Those who remember Allah standing, sitting and lying on their sides, and reflect on the creation of the heavens and the earth: Our Lord, You did not create this in vain. Glory be to You. Protect us from the punishment of the Fire.",
+      "bengali": "যারা দাঁড়িয়ে, বসে ও শুয়ে আল্লাহকে স্মরণ করে এবং আকাশ ও পৃথিবীর সৃষ্টি নিয়ে চিন্তা করে, আর বলে, ‘হে আমাদের রব! তুমি এগুলো অনর্থক সৃষ্টি করোনি। তুমি পবিত্র। তাই আগুনের শাস্তি থেকে আমাদের বাঁচাও।’"
+    },
+    {
+      "ref": "3:192",
+      "title": "A dua declaring that the wrongdoers have no helpers",
+      "arabic": "رَبَّنَآ إِنَّكَ مَن تُدۡخِلِ ٱلنَّارَ فَقَدۡ أَخۡزَيۡتَهُۥۖ وَمَا لِلظَّٰلِمِينَ مِنۡ أَنصَارࣲ‏",
+      "english": "Our Lord, whoever You admit into the Fire, You have disgraced him, and the wrongdoers have no helpers.",
+      "bengali": "‘হে আমাদের রব! তুমি যাকে আগুনে প্রবেশ করাবে, তাকে তুমি অপমান করেছ। জালিমদের কোনো সাহায্যকারী নেই।’"
+    },
+    {
+      "ref": "3:193–194",
+      "title": "A dua for forgiveness and for what Allah promised through His messengers",
+      "arabic": "رَّبَّنَآ إِنَّنَا سَمِعۡنَا مُنَادِيࣰ ا يُنَادِي لِلۡإِيمَٰنِ أَنۡ ءَامِنُواْ بِرَبِّكُمۡ فَـَٔامَنَّاۚ رَبَّنَا فَٱغۡفِرۡ لَنَا ذُنُوبَنَا وَكَفِّرۡ عَنَّا سَيِّـَٔاتِنَا وَتَوَفَّنَا مَعَ ٱلۡأَبۡرَارِ\nرَبَّنَا وَءَاتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ وَلَا تُخۡزِنَا يَوۡمَ ٱلۡقِيَٰمَةِۖ إِنَّكَ لَا تُخۡلِفُ ٱلۡمِيعَادَ",
+      "english": "Our Lord, we heard a caller calling to faith: Believe in your Lord — and we believed. Our Lord, forgive us our sins, wipe away our wrongdoings, and take us in death with the righteous.\nOur Lord, give us what You promised us through Your messengers, and do not disgrace us on the Day of Resurrection. You never break Your promise.",
+      "bengali": "‘হে আমাদের রব! আমরা একজন আহ্বানকারীকে শুনেছি, যিনি ঈমানের দিকে ডাকছিলেন: “তোমাদের রবের ওপর ঈমান আনো।” তাই আমরা ঈমান এনেছি। হে আমাদের রব! আমাদের পাপ ক্ষমা করো, আমাদের মন্দ কাজগুলো মুছে দাও এবং সৎকর্মশীলদের সঙ্গে আমাদের মৃত্যু দাও।’\n‘হে আমাদের রব! তুমি তোমার রাসুলদের মাধ্যমে আমাদের যা প্রতিশ্রুতি দিয়েছ, তা আমাদের দাও, আর কিয়ামতের দিন আমাদের অপমান করো না। নিশ্চয়ই তুমি প্রতিশ্রুতি ভঙ্গ করো না।’"
+    },
+    {
+      "ref": "4:75",
+      "title": "The oppressed people's dua for deliverance, a protector and a helper",
+      "arabic": "وَمَا لَكُمۡ لَا تُقَٰتِلُونَ فِي سَبِيلِ ٱللَّهِ وَٱلۡمُسۡتَضۡعَفِينَ مِنَ ٱلرِّجَالِ وَٱلنِّسَآءِ وَٱلۡوِلۡدَٰنِ ٱلَّذِينَ يَقُولُونَ رَبَّنَآ أَخۡرِجۡنَا مِنۡ هَٰذِهِ ٱلۡقَرۡيَةِ ٱلظَّالِمِ أَهۡلُهَا وَٱجۡعَل لَّنَا مِن لَّدُنكَ وَلِيࣰّ ا وَٱجۡعَل لَّنَا مِن لَّدُنكَ نَصِيرًا",
+      "english": "What is wrong with you, that you do not fight in Allah's way, and for the oppressed men, women and children who say, “Our Lord, take us out of this town whose people are wrongdoers, and give us a protector from You, and give us a helper from You”?",
+      "bengali": "তোমাদের কী হয়েছে, তোমরা আল্লাহর পথে এবং দুর্বল পুরুষ, নারী ও শিশুদের জন্য লড়াই করছ না, যারা বলে, ‘হে আমাদের রব! আমাদের এই জালিমদের জনপদ থেকে বের করে নাও, আর তোমার কাছ থেকে আমাদের একজন অভিভাবক দাও এবং তোমার কাছ থেকে আমাদের একজন সাহায্যকারী দাও’?"
+    },
+    {
+      "ref": "5:25",
+      "title": "Musa' prayer to be separated from the defiant people",
+      "arabic": "قَالَ رَبِّ إِنِّي لَآ أَمۡلِكُ إِلَّا نَفۡسِي وَأَخِيۖ فَٱفۡرُقۡ بَيۡنَنَا وَبَيۡنَ ٱلۡقَوۡمِ ٱلۡفَٰسِقِينَ",
+      "english": "He said, 'My Lord, I control no one but myself and my brother, so separate us from the defiant people.'",
+      "bengali": "তিনি বললেন, 'হে আমার রব, আমি নিজেকে আর আমার ভাইকে ছাড়া আর কারো উপর কর্তৃত্ব রাখি না। তাই আমাদের আর এই অবাধ্য জাতির মধ্যে পার্থক্য করে দাও।'"
+    },
+    {
+      "ref": "5:83",
+      "title": "A dua to be written among the witnesses",
+      "arabic": "وَإِذَا سَمِعُواْ مَآ أُنزِلَ إِلَى ٱلرَّسُولِ تَرَىٰٓ أَعۡيُنَهُمۡ تَفِيضُ مِنَ ٱلدَّمۡعِ مِمَّا عَرَفُواْ مِنَ ٱلۡحَقِّۖ يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱكۡتُبۡنَا مَعَ ٱلشَّٰهِدِينَ",
+      "english": "When they hear what was sent down to the Messenger, you see their eyes overflowing with tears from what they recognise of the truth. They say, 'Our Lord, we believe, so write us down among the witnesses.'",
+      "bengali": "আর যখন তারা শোনে, রাসুলের কাছে যা নাজিল হয়েছে, তখন তুমি দেখতে পাবে, তাদের চোখ অশ্রুতে ভরে যাচ্ছে, কারণ তারা সত্য চিনতে পেরেছে। তারা বলে, 'হে আমাদের রব, আমরা ঈমান এনেছি, তাই আমাদেরকে সাক্ষীদের সঙ্গে লিখে নাও।'"
+    },
+    {
+      "ref": "5:114",
+      "title": "Isa' dua for a table from heaven",
+      "arabic": "قَالَ عِيسَى ٱبۡنُ مَرۡيَمَ ٱللَّهُمَّ رَبَّنَآ أَنزِلۡ عَلَيۡنَا مَآئِدَةࣰ مِّنَ ٱلسَّمَآءِ تَكُونُ لَنَا عِيدࣰ ا لِّأَوَّلِنَا وَءَاخِرِنَا وَءَايَةࣰ مِّنكَۖ وَٱرۡزُقۡنَا وَأَنتَ خَيۡرُ ٱلرَّٰزِقِينَ",
+      "english": "Isa, son of Maryam, said, 'O Allah, our Lord, send down to us a table from heaven, to be a feast for the first of us and the last of us, and a sign from You. Provide for us — You are the best of providers.'",
+      "bengali": "মরিয়মের ছেলে ঈসা বললেন, 'হে আল্লাহ, হে আমাদের রব, আমাদের জন্য আকাশ থেকে একটি খাবারের টেবিল নামিয়ে দাও, যা আমাদের প্রথম ও শেষজনের জন্য উৎসব হবে, আর তোমার পক্ষ থেকে একটি নিদর্শন হবে। আর আমাদের রিজিক দাও — তুমিই তো রিজিক দেওয়ার মধ্যে সেরা।'"
+    },
+    {
+      "ref": "6:63",
+      "title": "A dua for deliverance from distress",
+      "arabic": "قُلۡ مَن يُنَجِّيكُم مِّن ظُلُمَٰتِ ٱلۡبَرِّ وَٱلۡبَحۡرِ تَدۡعُونَهُۥ تَضَرُّعࣰ ا وَخُفۡيَةࣰ لَّئِنۡ أَنجَىٰنَا مِنۡ هَٰذِهِۦ لَنَكُونَنَّ مِنَ ٱلشَّٰكِرِينَ",
+      "english": "Say, \"Who saves you from the darkness of the land and the sea, when you call on Him humbly and in secret: 'If He saves us from this, we will surely be among the grateful'?\"",
+      "bengali": "বলো, স্থল ও সমুদ্রের অন্ধকার থেকে তোমাদেরকে কে বাঁচায়, যখন তোমরা বিনীতভাবে ও গোপনে তাঁকে ডাকো: 'তিনি যদি আমাদেরকে এ থেকে বাঁচান, তবে আমরা অবশ্যই কৃতজ্ঞদের মধ্যে থাকব'?"
+    },
+    {
+      "ref": "7:23",
+      "title": "A dua for forgiveness after wronging oneself",
+      "arabic": "قَالَا رَبَّنَا ظَلَمۡنَآ أَنفُسَنَا وَإِن لَّمۡ تَغۡفِرۡ لَنَا وَتَرۡحَمۡنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ",
+      "english": "They said, \"Our Lord, we have wronged ourselves, and if You do not forgive us and have mercy on us, we will surely be among the losers.\"",
+      "bengali": "তারা বলল, \"হে আমাদের রব, আমরা নিজেদের উপর জুলুম করেছি। তুমি যদি আমাদের ক্ষমা না করো আর আমাদের উপর দয়া না করো, তাহলে আমরা অবশ্যই ক্ষতিগ্রস্তদের একজন হয়ে যাব।\""
+    },
+    {
+      "ref": "7:47",
+      "title": "A dua not to be placed with the wrongdoers",
+      "arabic": "۞وَإِذَا صُرِفَتۡ أَبۡصَٰرُهُمۡ تِلۡقَآءَ أَصۡحَٰبِ ٱلنَّارِ قَالُواْ رَبَّنَا لَا تَجۡعَلۡنَا مَعَ ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ",
+      "english": "And when their eyes are turned toward the companions of the Fire, they will say, \"Our Lord, do not place us with the wrongdoing people.\"",
+      "bengali": "আর যখন তাদের দৃষ্টি জাহান্নামের অধিবাসীদের দিকে ফেরানো হবে, তখন তারা বলবে, \"হে আমাদের রব, আমাদের জালিমদের সাথে রেখো না।\""
+    },
+    {
+      "ref": "7:89",
+      "title": "A dua for Allah to judge with truth",
+      "arabic": "قَدِ ٱفۡتَرَيۡنَا عَلَى ٱللَّهِ كَذِبًا إِنۡ عُدۡنَا فِي مِلَّتِكُم بَعۡدَ إِذۡ نَجَّىٰنَا ٱللَّهُ مِنۡهَاۚ وَمَا يَكُونُ لَنَآ أَن نَّعُودَ فِيهَآ إِلَّآ أَن يَشَآءَ ٱللَّهُ رَبُّنَاۚ وَسِعَ رَبُّنَا كُلَّ شَيۡءٍ عِلۡمًاۚ عَلَى ٱللَّهِ تَوَكَّلۡنَاۚ رَبَّنَا ٱفۡتَحۡ بَيۡنَنَا وَبَيۡنَ قَوۡمِنَا بِٱلۡحَقِّ وَأَنتَ خَيۡرُ ٱلۡفَٰتِحِينَ",
+      "english": "\"We would have invented a lie against Allah if we returned to your way after Allah saved us from it. It is not for us to return to it, except if Allah, our Lord, wills. Our Lord encompasses all things in knowledge. In Allah we have placed our trust. Our Lord, judge between us and our people with truth, and You are the best of judges.\"",
+      "bengali": "আল্লাহ আমাদের এর থেকে বাঁচানোর পর আমরা যদি তোমাদের ধর্মে ফিরে যাই, তাহলে আমরা আল্লাহর উপর মিথ্যা রটনা করব। আমাদের রব আল্লাহ না চাইলে আমাদের পক্ষে এতে ফেরা সম্ভব নয়। আমাদের রবের জ্ঞান সবকিছুকে ঘিরে রেখেছে। আমরা আল্লাহর উপর ভরসা করেছি। হে আমাদের রব, আমাদের আর আমাদের জাতির মাঝে সত্যের সাথে ফয়সালা করে দাও। তুমিই সবচেয়ে ভালো ফয়সালাকারী।"
+    },
+    {
+      "ref": "7:126",
+      "title": "A dua for patience and a Muslim death",
+      "arabic": "وَمَا تَنقِمُ مِنَّآ إِلَّآ أَنۡ ءَامَنَّا بِـَٔايَٰتِ رَبِّنَا لَمَّا جَآءَتۡنَاۚ رَبَّنَآ أَفۡرِغۡ عَلَيۡنَا صَبۡرࣰ ا وَتَوَفَّنَا مُسۡلِمِينَ",
+      "english": "\"You take revenge on us only because we believed in the signs of our Lord when they came to us. Our Lord, pour patience upon us, and take us as Muslims.\"",
+      "bengali": "\"তুমি আমাদের উপর প্রতিশোধ নিচ্ছ শুধু এজন্য যে আমরা আমাদের রবের আয়াতগুলোর উপর ঈমান এনেছি, যখন সেগুলো আমাদের কাছে এসেছিল। হে আমাদের রব, আমাদের উপর ধৈর্য ঢেলে দাও, আর আমাদের মুসলিম হিসেবে মৃত্যু দাও।\""
+    },
+    {
+      "ref": "7:143",
+      "title": "Musa's dua to see Allah, and his repentance",
+      "arabic": "وَلَمَّا جَآءَ مُوسَىٰ لِمِيقَٰتِنَا وَكَلَّمَهُۥ رَبُّهُۥ قَالَ رَبِّ أَرِنِيٓ أَنظُرۡ إِلَيۡكَۚ قَالَ لَن تَرَىٰنِي وَلَٰكِنِ ٱنظُرۡ إِلَى ٱلۡجَبَلِ فَإِنِ ٱسۡتَقَرَّ مَكَانَهُۥ فَسَوۡفَ تَرَىٰنِيۚ فَلَمَّا تَجَلَّىٰ رَبُّهُۥ لِلۡجَبَلِ جَعَلَهُۥ دَكࣰّ ا وَخَرَّ مُوسَىٰ صَعِقࣰ اۚ فَلَمَّآ أَفَاقَ قَالَ سُبۡحَٰنَكَ تُبۡتُ إِلَيۡكَ وَأَنَا۠ أَوَّلُ ٱلۡمُؤۡمِنِينَ",
+      "english": "And when Musa came to Our appointed time, and his Lord spoke to him, he said, \"My Lord, show me, that I may look at You.\" He said, \"You will not see Me, but look at the mountain. If it stays in its place, you will see Me.\" When his Lord revealed Himself to the mountain, He made it crumble, and Musa fell down, unconscious. When he recovered, he said, \"Glory be to You. I turn to You in repentance, and I am the first of the believers.\"",
+      "bengali": "মূসা যখন আমার নির্ধারিত সময়ে এলেন, আর তাঁর রব তাঁর সাথে কথা বললেন, তখন তিনি বললেন, \"হে আমার রব, আমাকে দেখা দাও, যাতে আমি তোমাকে দেখতে পাই।\" আল্লাহ বললেন, \"তুমি আমাকে দেখতে পাবে না। কিন্তু পাহাড়ের দিকে তাকাও। সেটা যদি নিজের জায়গায় স্থির থাকে, তাহলে তুমি আমাকে দেখতে পাবে।\" তারপর তাঁর রব যখন পাহাড়ের উপর প্রকাশিত হলেন, তখন তা চূর্ণবিচূর্ণ হয়ে গেল, আর মূসা অজ্ঞান হয়ে পড়ে গেলেন। যখন তাঁর জ্ঞান ফিরল, তখন তিনি বললেন, \"তুমি পবিত্র। আমি তোমার কাছে তওবা করছি, আর আমি ঈমানদারদের মধ্যে প্রথম।\""
+    },
+    {
+      "ref": "7:149",
+      "title": "A plea for mercy and forgiveness",
+      "arabic": "وَلَمَّا سُقِطَ فِيٓ أَيۡدِيهِمۡ وَرَأَوۡاْ أَنَّهُمۡ قَدۡ ضَلُّواْ قَالُواْ لَئِن لَّمۡ يَرۡحَمۡنَا رَبُّنَا وَيَغۡفِرۡ لَنَا لَنَكُونَنَّ مِنَ ٱلۡخَٰسِرِينَ",
+      "english": "And when they felt regret, and saw that they had gone astray, they said, \"If our Lord does not have mercy on us and forgive us, we will surely be among the losers.\"",
+      "bengali": "যখন তাদের হাতে অনুশোচনা এলো, আর তারা বুঝতে পারল যে তারা পথভ্রষ্ট হয়েছে, তখন তারা বলল, \"আমাদের রব যদি আমাদের দয়া না করেন আর আমাদের ক্ষমা না করেন, তাহলে আমরা অবশ্যই ক্ষতিগ্রস্তদের একজন হয়ে যাব।\""
+    },
+    {
+      "ref": "7:151",
+      "title": "Musa's dua for forgiveness for himself and his brother",
+      "arabic": "قَالَ رَبِّ ٱغۡفِرۡ لِي وَلِأَخِي وَأَدۡخِلۡنَا فِي رَحۡمَتِكَۖ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ",
+      "english": "He said, \"My Lord, forgive me and my brother, and admit us into Your mercy. You are the most merciful of the merciful.\"",
+      "bengali": "মূসা বললেন, \"হে আমার রব, আমাকে আর আমার ভাইকে ক্ষমা করো, আর আমাদের তোমার রহমতের মধ্যে ঢুকিয়ে দাও। তুমিই সবচেয়ে দয়ালু।\""
+    },
+    {
+      "ref": "7:155–156",
+      "title": "Musa's dua for forgiveness and good in both worlds",
+      "arabic": "وَٱخۡتَارَ مُوسَىٰ قَوۡمَهُۥ سَبۡعِينَ رَجُلࣰ ا لِّمِيقَٰتِنَاۖ فَلَمَّآ أَخَذَتۡهُمُ ٱلرَّجۡفَةُ قَالَ رَبِّ لَوۡ شِئۡتَ أَهۡلَكۡتَهُم مِّن قَبۡلُ وَإِيَّٰيَۖ أَتُهۡلِكُنَا بِمَا فَعَلَ ٱلسُّفَهَآءُ مِنَّآۖ إِنۡ هِيَ إِلَّا فِتۡنَتُكَ تُضِلُّ بِهَا مَن تَشَآءُ وَتَهۡدِي مَن تَشَآءُۖ أَنتَ وَلِيُّنَا فَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَاۖ وَأَنتَ خَيۡرُ ٱلۡغَٰفِرِينَ\n۞وَٱكۡتُبۡ لَنَا فِي هَٰذِهِ ٱلدُّنۡيَا حَسَنَةࣰ وَفِي ٱلۡأٓخِرَةِ إِنَّا هُدۡنَآ إِلَيۡكَۚ قَالَ عَذَابِيٓ أُصِيبُ بِهِۦ مَنۡ أَشَآءُۖ وَرَحۡمَتِي وَسِعَتۡ كُلَّ شَيۡءࣲۚ فَسَأَكۡتُبُهَا لِلَّذِينَ يَتَّقُونَ وَيُؤۡتُونَ ٱلزَّكَوٰةَ وَٱلَّذِينَ هُم بِـَٔايَٰتِنَا يُؤۡمِنُونَ",
+      "english": "And Musa chose seventy men from his people for Our appointed time. When the earthquake seized them, he said, \"My Lord, if You had willed, You could have destroyed them before, and me too. Will You destroy us for what the foolish among us did? It is only Your trial — You lead astray whom You will with it, and guide whom You will. You are our Protector, so forgive us and have mercy on us. You are the best of those who forgive.\"\n\"And write for us good in this world and in the Hereafter. We have turned to You.\" He said, \"My punishment — I strike with it whom I will. And My mercy encompasses all things. I will write it for those who are Allah-conscious, and give the alms, and those who believe in Our signs.\"",
+      "bengali": "মূসা তাঁর জাতি থেকে সত্তরজন লোককে আমার নির্ধারিত সময়ের জন্য বেছে নিলেন। যখন ভূমিকম্প তাদের পাকড়াও করল, তখন তিনি বললেন, \"হে আমার রব, তুমি চাইলে আগেই তাদের আর আমাকে ধ্বংস করতে পারতে। আমাদের মধ্যে নির্বোধরা যা করেছে, তার জন্য কি তুমি আমাদের ধ্বংস করবে? এটা তো শুধু তোমার পরীক্ষা। তুমি যাকে ইচ্ছা, তাকে এর মাধ্যমে পথভ্রষ্ট করো, আর যাকে ইচ্ছা, তাকে হেদায়েত দাও। তুমিই আমাদের অভিভাবক। তাই আমাদের ক্ষমা করো, আর আমাদের উপর দয়া করো। তুমিই সবচেয়ে ভালো ক্ষমাকারী।\"\n\"আর আমাদের জন্য এই দুনিয়ায় ভালো কিছু লিখে দাও, আর আখেরাতেও, কারণ আমরা তোমার দিকেই ফিরে এসেছি।\" আল্লাহ বললেন, \"আমার শাস্তি আমি যাকে ইচ্ছা, তাকে দিই। আর আমার রহমত সবকিছুকে ঘিরে রেখেছে। তাই আমি তা লিখে দেব তাদের জন্য, যারা তাকওয়া অবলম্বন করে, জাকাত দেয়, আর আমার আয়াতগুলোর উপর ঈমান আনে।\""
+    },
+    {
+      "ref": "7:189",
+      "title": "A dua for a righteous child",
+      "arabic": "۞هُوَ ٱلَّذِي خَلَقَكُم مِّن نَّفۡسࣲ وَٰحِدَةࣲ وَجَعَلَ مِنۡهَا زَوۡجَهَا لِيَسۡكُنَ إِلَيۡهَاۖ فَلَمَّا تَغَشَّىٰهَا حَمَلَتۡ حَمۡلًا خَفِيفࣰ ا فَمَرَّتۡ بِهِۦۖ فَلَمَّآ أَثۡقَلَت دَّعَوَا ٱللَّهَ رَبَّهُمَا لَئِنۡ ءَاتَيۡتَنَا صَٰلِحࣰ ا لَّنَكُونَنَّ مِنَ ٱلشَّٰكِرِينَ",
+      "english": "It is He who created you from a single soul, and made from it its mate, so that he might find rest in her. When he covered her, she conceived a light burden, and carried it along. When it grew heavy, they both called upon Allah, their Lord, \"If You give us a righteous child, we will surely be among the thankful.\"",
+      "bengali": "তিনিই তোমাদের একটিমাত্র সত্তা থেকে সৃষ্টি করেছেন, আর সেখান থেকে তার সঙ্গিনীকে বানিয়েছেন, যাতে সে তার কাছে শান্তি পায়। স্বামী যখন স্ত্রীর সাথে মিলিত হলো, তখন সে হালকা গর্ভ ধারণ করল, আর তা নিয়ে চলাফেরা করতে লাগল। গর্ভ যখন ভারী হয়ে গেল, তখন তারা দুজন আল্লাহকে, তাদের রবকে ডেকে বলল, \"তুমি যদি আমাদের একটি ভালো সন্তান দাও, তাহলে আমরা অবশ্যই কৃতজ্ঞদের একজন হব।\""
+    },
+    {
+      "ref": "9:129",
+      "title": "Allah is enough for me",
+      "arabic": "فَإِن تَوَلَّوۡاْ فَقُلۡ حَسۡبِيَ ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَۖ عَلَيۡهِ تَوَكَّلۡتُۖ وَهُوَ رَبُّ ٱلۡعَرۡشِ ٱلۡعَظِيمِ",
+      "english": "But if they turn away, say: 'Allah is enough for me. There is no god but Him. In Him I put my trust, and He is the Lord of the mighty Throne.'",
+      "bengali": "তবে তারা যদি মুখ ফিরিয়ে নেয়, তবে বলো: “আল্লাহই আমার জন্য যথেষ্ট। তিনি ছাড়া আর কোনো উপাস্য নেই। আমি তাঁর ওপরই ভরসা রাখি, আর তিনিই মহা আরশের রব।”"
+    },
+    {
+      "ref": "10:22",
+      "title": "A plea for rescue at sea",
+      "arabic": "هُوَ ٱلَّذِي يُسَيِّرُكُمۡ فِي ٱلۡبَرِّ وَٱلۡبَحۡرِۖ حَتَّىٰٓ إِذَا كُنتُمۡ فِي ٱلۡفُلۡكِ وَجَرَيۡنَ بِهِم بِرِيحࣲ طَيِّبَةࣲ وَفَرِحُواْ بِهَا جَآءَتۡهَا رِيحٌ عَاصِفࣱ وَجَآءَهُمُ ٱلۡمَوۡجُ مِن كُلِّ مَكَانࣲ وَظَنُّوٓاْ أَنَّهُمۡ أُحِيطَ بِهِمۡ دَعَوُاْ ٱللَّهَ مُخۡلِصِينَ لَهُ ٱلدِّينَ لَئِنۡ أَنجَيۡتَنَا مِنۡ هَٰذِهِۦ لَنَكُونَنَّ مِنَ ٱلشَّٰكِرِينَ",
+      "english": "It is He who carries you over land and sea. When you are on the ships, and they sail with them with a fair wind, and they rejoice in it, a violent wind comes upon them, and waves come at them from every side, and they think they are surrounded. Then they call upon Allah, sincere in faith to Him alone: \"If You save us from this, we will surely be among the thankful.\"",
+      "bengali": "তিনিই তোমাদের স্থলে ও সমুদ্রে চলাচল করান। যখন তোমরা জাহাজে থাকো, আর অনুকূল বাতাসে জাহাজ তাদের নিয়ে চলে, আর তারা তাতে খুশি হয়, তখন হঠাৎ ঝোড়ো বাতাস আসে, আর চারদিক থেকে ঢেউ আসে। তারা মনে করে তারা ঘেরাও হয়ে গেছে, তখন তারা একনিষ্ঠভাবে আল্লাহকে ডাকে — ‘তুমি যদি আমাদের এই বিপদ থেকে বাঁচাও, আমরা অবশ্যই কৃতজ্ঞদের মধ্যে থাকব।’"
+    },
+    {
+      "ref": "10:85–86",
+      "title": "A dua not to be made a trial for wrongdoers, and for rescue",
+      "arabic": "فَقَالُواْ عَلَى ٱللَّهِ تَوَكَّلۡنَا رَبَّنَا لَا تَجۡعَلۡنَا فِتۡنَةࣰ لِّلۡقَوۡمِ ٱلظَّٰلِمِينَ\nوَنَجِّنَا بِرَحۡمَتِكَ مِنَ ٱلۡقَوۡمِ ٱلۡكَٰفِرِينَ",
+      "english": "They said, \"In Allah we have put our trust. Our Lord, do not make us a trial for the wrongdoing people,\nand save us by Your mercy from the disbelieving people.",
+      "bengali": "তারা বলল, ‘আমরা আল্লাহর ওপরই ভরসা করেছি। হে আমাদের রব, আমাদের জালিম জাতির জন্য পরীক্ষার কারণ বানিও না।’\nআর তোমার রহমতে আমাদের কাফের জাতি থেকে বাঁচাও।’"
+    },
+    {
+      "ref": "10:88",
+      "title": "Musa's dua against Pharaoh's wealth",
+      "arabic": "وَقَالَ مُوسَىٰ رَبَّنَآ إِنَّكَ ءَاتَيۡتَ فِرۡعَوۡنَ وَمَلَأَهُۥ زِينَةࣰ وَأَمۡوَٰلࣰ ا فِي ٱلۡحَيَوٰةِ ٱلدُّنۡيَا رَبَّنَا لِيُضِلُّواْ عَن سَبِيلِكَۖ رَبَّنَا ٱطۡمِسۡ عَلَىٰٓ أَمۡوَٰلِهِمۡ وَٱشۡدُدۡ عَلَىٰ قُلُوبِهِمۡ فَلَا يُؤۡمِنُواْ حَتَّىٰ يَرَوُاْ ٱلۡعَذَابَ ٱلۡأَلِيمَ",
+      "english": "Musa said, \"Our Lord, You have given Pharaoh and his chiefs splendour and wealth in the life of this world, Our Lord, so that they may lead people astray from Your way. Our Lord, wipe out their wealth and harden their hearts, so that they will not believe until they see the painful punishment.\"",
+      "bengali": "মূসা বললেন, ‘হে আমাদের রব, তুমি ফেরাউন ও তার নেতাদের দুনিয়ার জীবনে সাজসজ্জা ও সম্পদ দিয়েছ — হে আমাদের রব, যাতে তারা তোমার পথ থেকে মানুষকে বিভ্রান্ত করে! হে আমাদের রব, তাদের সম্পদ ধ্বংস করে দাও, আর তাদের অন্তর কঠিন করে দাও, যাতে যন্ত্রণাদায়ক শাস্তি না দেখা পর্যন্ত তারা ঈমান না আনে।’"
+    },
+    {
+      "ref": "11:45",
+      "title": "Nuh's plea about his son",
+      "arabic": "وَنَادَىٰ نُوحࣱ رَّبَّهُۥ فَقَالَ رَبِّ إِنَّ ٱبۡنِي مِنۡ أَهۡلِي وَإِنَّ وَعۡدَكَ ٱلۡحَقُّ وَأَنتَ أَحۡكَمُ ٱلۡحَٰكِمِينَ",
+      "english": "And Nuh called upon his Lord and said, 'My Lord, my son is of my family, and Your promise is true, and You are the most just of judges.'",
+      "bengali": "নূহ তাঁর রবকে ডেকে বললেন, ‘হে আমার রব, আমার ছেলে তো আমার পরিবারের একজন। আর তোমার ওয়াদা সত্যি, আর তুমিই সেরা বিচারক।’"
+    },
+    {
+      "ref": "11:47",
+      "title": "Nuh's dua for forgiveness and mercy",
+      "arabic": "قَالَ رَبِّ إِنِّيٓ أَعُوذُ بِكَ أَنۡ أَسۡـَٔلَكَ مَا لَيۡسَ لِي بِهِۦ عِلۡمࣱۖ وَإِلَّا تَغۡفِرۡ لِي وَتَرۡحَمۡنِيٓ أَكُن مِّنَ ٱلۡخَٰسِرِينَ",
+      "english": "He said, 'My Lord, I seek refuge with You from asking You about what I have no knowledge of. And if You do not forgive me and have mercy on me, I will be among the losers.'",
+      "bengali": "তিনি বললেন, ‘হে আমার রব, যে বিষয়ে আমার জ্ঞান নেই, তা তোমার কাছে চাওয়া থেকে আমি তোমার আশ্রয় চাই। তুমি যদি আমাকে ক্ষমা না করো আর আমার ওপর রহম না করো, তাহলে আমি ক্ষতিগ্রস্তদের মধ্যে পড়ব।’"
+    },
+    {
+      "ref": "12:33",
+      "title": "Yusuf's dua to be kept from temptation",
+      "arabic": "قَالَ رَبِّ ٱلسِّجۡنُ أَحَبُّ إِلَيَّ مِمَّا يَدۡعُونَنِيٓ إِلَيۡهِۖ وَإِلَّا تَصۡرِفۡ عَنِّي كَيۡدَهُنَّ أَصۡبُ إِلَيۡهِنَّ وَأَكُن مِّنَ ٱلۡجَٰهِلِينَ",
+      "english": "He said, 'My Lord, prison is dearer to me than what they call me to. If You do not turn their plot away from me, I will incline towards them and be among the ignorant.'",
+      "bengali": "সে বলল, “হে আমার রব, তারা আমাকে যেদিকে ডাকছে, তার চেয়ে জেল আমার কাছে বেশি পছন্দের। তুমি যদি তাদের চক্রান্ত আমার কাছ থেকে দূরে না সরাও, তা হলে আমি তাদের দিকে ঝুঁকে পড়ব আর অজ্ঞদের একজন হয়ে যাব।”"
+    },
+    {
+      "ref": "12:86",
+      "title": "Yaqub's complaint of grief to Allah alone",
+      "arabic": "قَالَ إِنَّمَآ أَشۡكُواْ بَثِّي وَحُزۡنِيٓ إِلَى ٱللَّهِ وَأَعۡلَمُ مِنَ ٱللَّهِ مَا لَا تَعۡلَمُونَ",
+      "english": "He said, 'I complain of my suffering and my grief only to Allah, and I know from Allah what you do not know.'",
+      "bengali": "তিনি বললেন, “আমি আমার দুঃখ ও কষ্টের কথা শুধু আল্লাহর কাছেই বলছি। আর আমি আল্লাহর কাছ থেকে এমন কিছু জানি, যা তোমরা জানো না।”"
+    },
+    {
+      "ref": "12:101",
+      "title": "Yusuf's dua for a Muslim death and the righteous",
+      "arabic": "۞رَبِّ قَدۡ ءَاتَيۡتَنِي مِنَ ٱلۡمُلۡكِ وَعَلَّمۡتَنِي مِن تَأۡوِيلِ ٱلۡأَحَادِيثِۚ فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ أَنتَ وَلِيِّۦ فِي ٱلدُّنۡيَا وَٱلۡأٓخِرَةِۖ تَوَفَّنِي مُسۡلِمࣰ ا وَأَلۡحِقۡنِي بِٱلصَّٰلِحِينَ",
+      "english": "'My Lord, You have given me some authority, and taught me the interpretation of events. Originator of the heavens and the earth, You are my guardian in this world and the Hereafter. Take me as one who submits to You, and join me with the righteous.'",
+      "bengali": "“হে আমার রব, তুমি আমাকে রাজত্ব দিয়েছ, আর আমাকে স্বপ্নের ব্যাখ্যা শিখিয়েছ। হে আকাশ ও পৃথিবীর স্রষ্টা, তুমি দুনিয়া ও আখিরাতে আমার অভিভাবক। আমাকে মুসলিম হিসেবে মৃত্যু দাও, আর আমাকে ভালো মানুষদের সঙ্গে মিলিয়ে দাও।”"
+    },
+    {
+      "ref": "14:35–41",
+      "title": "Ibrahim's dua for Makkah, his descendants, prayer and forgiveness",
+      "arabic": "وَإِذۡ قَالَ إِبۡرَٰهِيمُ رَبِّ ٱجۡعَلۡ هَٰذَا ٱلۡبَلَدَ ءَامِنࣰ ا وَٱجۡنُبۡنِي وَبَنِيَّ أَن نَّعۡبُدَ ٱلۡأَصۡنَامَ\nرَبِّ إِنَّهُنَّ أَضۡلَلۡنَ كَثِيرࣰ ا مِّنَ ٱلنَّاسِۖ فَمَن تَبِعَنِي فَإِنَّهُۥ مِنِّيۖ وَمَنۡ عَصَانِي فَإِنَّكَ غَفُورࣱ رَّحِيمࣱ‏\nرَّبَّنَآ إِنِّيٓ أَسۡكَنتُ مِن ذُرِّيَّتِي بِوَادٍ غَيۡرِ ذِي زَرۡعٍ عِندَ بَيۡتِكَ ٱلۡمُحَرَّمِ رَبَّنَا لِيُقِيمُواْ ٱلصَّلَوٰةَ فَٱجۡعَلۡ أَفۡـِٔدَةࣰ مِّنَ ٱلنَّاسِ تَهۡوِيٓ إِلَيۡهِمۡ وَٱرۡزُقۡهُم مِّنَ ٱلثَّمَرَٰتِ لَعَلَّهُمۡ يَشۡكُرُونَ\nرَبَّنَآ إِنَّكَ تَعۡلَمُ مَا نُخۡفِي وَمَا نُعۡلِنُۗ وَمَا يَخۡفَىٰ عَلَى ٱللَّهِ مِن شَيۡءࣲ فِي ٱلۡأَرۡضِ وَلَا فِي ٱلسَّمَآءِ\nٱلۡحَمۡدُ لِلَّهِ ٱلَّذِي وَهَبَ لِي عَلَى ٱلۡكِبَرِ إِسۡمَٰعِيلَ وَإِسۡحَٰقَۚ إِنَّ رَبِّي لَسَمِيعُ ٱلدُّعَآءِ\nرَبِّ ٱجۡعَلۡنِي مُقِيمَ ٱلصَّلَوٰةِ وَمِن ذُرِّيَّتِيۚ رَبَّنَا وَتَقَبَّلۡ دُعَآءِ\nرَبَّنَا ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِلۡمُؤۡمِنِينَ يَوۡمَ يَقُومُ ٱلۡحِسَابُ",
+      "english": "And when Ibrahim said, \"My Lord, make this town safe, and keep me and my children away from worshipping idols.\nMy Lord, they have led many people astray. Whoever follows me is of me, and whoever disobeys me — You are Forgiving, Merciful.\nOur Lord, I have settled some of my descendants in a valley with no crops, near Your sacred House, our Lord, so that they may keep up prayer. Make the hearts of people turn towards them, and provide them with fruits, so that they may be grateful.\nOur Lord, You know what we hide and what we declare. Nothing on earth or in heaven is hidden from Allah.\nPraise be to Allah, who gave me Ismail and Ishaq in my old age. My Lord hears prayer.\nMy Lord, make me one who keeps up prayer, and from my descendants too. Our Lord, accept my prayer.\nOur Lord, forgive me, and my parents, and the believers, on the Day when the reckoning comes.\"",
+      "bengali": "আর যখন ইবরাহিম বলল, \"হে আমার রব, এই শহরকে নিরাপদ করো, আর আমাকে আর আমার সন্তানদের মূর্তি পুজো থেকে দূরে রাখো।\"\n\"হে আমার রব, এগুলো অনেক মানুষকে পথভ্রষ্ট করেছে। যে আমার অনুসরণ করবে, সে আমারই। আর যে আমার অবাধ্য হবে — তুমি তো ক্ষমাশীল, দয়াময়।\"\n\"হে আমাদের রব, আমি আমার কিছু সন্তানকে এমন এক উপত্যকায় বসতি দিয়েছি, যেখানে কোনো ফসল হয় না, তোমার পবিত্র ঘরের কাছে — হে আমাদের রব, যাতে তারা নামাজ কায়েম করে। তাই মানুষের মন তাদের দিকে ঝুঁকিয়ে দাও, আর তাদের ফলমূল দিয়ে রিজিক দাও, যাতে তারা কৃতজ্ঞ হয়।\"\n\"হে আমাদের রব, আমরা যা লুকাই আর যা প্রকাশ করি, তুমি সবই জানো। আল্লাহর কাছে পৃথিবীতে বা আকাশে কোনো কিছুই লুকানো থাকে না।\"\n\"সব প্রশংসা আল্লাহর, যিনি বৃদ্ধ বয়সে আমাকে ইসমাইল আর ইসহাক দিয়েছেন। আমার রব নিশ্চয়ই দোয়া শোনেন।\"\n\"হে আমার রব, আমাকে নামাজ কায়েমকারী করো, আর আমার সন্তানদের মধ্য থেকেও। হে আমাদের রব, আমার দোয়া কবুল করো।\"\n\"হে আমাদের রব, আমাকে, আমার বাবা-মাকে আর মুমিনদের ক্ষমা করো, যেদিন হিসাব শুরু হবে।\""
+    },
+    {
+      "ref": "17:24",
+      "title": "A dua for mercy on one's parents",
+      "arabic": "وَٱخۡفِضۡ لَهُمَا جَنَاحَ ٱلذُّلِّ مِنَ ٱلرَّحۡمَةِ وَقُل رَّبِّ ٱرۡحَمۡهُمَا كَمَا رَبَّيَانِي صَغِيرࣰ ا",
+      "english": "Lower to them the wing of humility out of mercy, and say: My Lord, have mercy on them, as they raised me when I was small.",
+      "bengali": "দয়ার সঙ্গে তাদের সামনে বিনয়ের ডানা নামিয়ে দাও, আর বলো: হে আমার রব, তাঁদের ওপর দয়া করুন, যেমন তাঁরা ছোটবেলায় আমাকে লালন-পালন করেছেন।"
+    },
+    {
+      "ref": "17:80",
+      "title": "A dua for a truthful entry and exit, and a supporting authority",
+      "arabic": "وَقُل رَّبِّ أَدۡخِلۡنِي مُدۡخَلَ صِدۡقࣲ وَأَخۡرِجۡنِي مُخۡرَجَ صِدۡقࣲ وَٱجۡعَل لِّي مِن لَّدُنكَ سُلۡطَٰنࣰ ا نَّصِيرࣰ ا",
+      "english": "Say: My Lord, let me enter with a truthful entry and leave with a truthful exit, and grant me from Yourself a supporting authority.",
+      "bengali": "আর বলো: হে আমার রব, আমাকে সত্যের সঙ্গে প্রবেশ করান, সত্যের সঙ্গে বের করে আনুন, আর আপনার কাছ থেকে আমাকে সাহায্যকারী শক্তি দিন।"
+    },
+    {
+      "ref": "18:10",
+      "title": "The dua of the People of the Cave",
+      "arabic": "إِذۡ أَوَى ٱلۡفِتۡيَةُ إِلَى ٱلۡكَهۡفِ فَقَالُواْ رَبَّنَآ ءَاتِنَا مِن لَّدُنكَ رَحۡمَةࣰ وَهَيِّئۡ لَنَا مِنۡ أَمۡرِنَا رَشَدࣰ ا",
+      "english": "When the young men took refuge in the cave, they said: Our Lord, grant us mercy from Yourself, and guide us to the right course in our affair.",
+      "bengali": "যখন যুবকেরা গুহায় আশ্রয় নিল, তারা বলল: হে আমাদের রব, আপনার কাছ থেকে আমাদের রহমত দিন, আর আমাদের কাজের জন্য সঠিক পথের ব্যবস্থা করে দিন।"
+    },
+    {
+      "ref": "19:4–6",
+      "title": "Zakariya's dua for an heir",
+      "arabic": "قَالَ رَبِّ إِنِّي وَهَنَ ٱلۡعَظۡمُ مِنِّي وَٱشۡتَعَلَ ٱلرَّأۡسُ شَيۡبࣰ ا وَلَمۡ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيࣰّ ا\nوَإِنِّي خِفۡتُ ٱلۡمَوَٰلِيَ مِن وَرَآءِي وَكَانَتِ ٱمۡرَأَتِي عَاقِرࣰ ا فَهَبۡ لِي مِن لَّدُنكَ وَلِيࣰّ ا\nيَرِثُنِي وَيَرِثُ مِنۡ ءَالِ يَعۡقُوبَۖ وَٱجۡعَلۡهُ رَبِّ رَضِيࣰّ ا",
+      "english": "He said: My Lord, my bones have grown weak, and my head is lit up with grey hair, and I have never been disappointed in praying to You, my Lord.\nI fear those who will come after me, and my wife is barren, so grant me, from Yourself, an heir\nwho will inherit from me and inherit from the family of Yaqub, and make him, my Lord, pleasing to You.",
+      "bengali": "সে বলেছিল, \"হে আমার প্রভু, আমার হাড়গুলো দুর্বল হয়ে গেছে, আমার মাথা পেকে গেছে, আর হে আমার প্রভু, তোমাকে ডেকে আমি কখনো নিরাশ হইনি।\"\nআমার পরে যারা আসবে তাদের নিয়ে আমি ভয় পাচ্ছি, আর আমার স্ত্রী বন্ধ্যা। তাই তুমি তোমার নিজের পক্ষ থেকে আমাকে একজন উত্তরাধিকারী দাও,\nযে আমার উত্তরাধিকারী হবে, ইয়াকুবের পরিবারেরও উত্তরাধিকারী হবে, আর হে আমার প্রভু, তাকে তুমি তোমার পছন্দের মানুষ বানাও।"
+    },
+    {
+      "ref": "19:10",
+      "title": "Zakariya asks his Lord for a sign",
+      "arabic": "قَالَ رَبِّ ٱجۡعَل لِّيٓ ءَايَةࣰۖ قَالَ ءَايَتُكَ أَلَّا تُكَلِّمَ ٱلنَّاسَ ثَلَٰثَ لَيَالࣲ سَوِيࣰّ ا",
+      "english": "He said: My Lord, give me a sign. He said: Your sign is that you will not speak to people for three nights, though you are sound.",
+      "bengali": "সে বলল, \"হে আমার প্রভু, আমাকে একটা নিদর্শন দাও।\" তিনি বললেন, \"তোমার নিদর্শন হলো, তুমি সুস্থ থাকা সত্ত্বেও তিন রাত মানুষের সঙ্গে কথা বলতে পারবে না।\""
+    },
+    {
+      "ref": "20:25–34",
+      "title": "Musa' dua to open his heart, ease his task and give him Harun as helper",
+      "arabic": "قَالَ رَبِّ ٱشۡرَحۡ لِي صَدۡرِي\nوَيَسِّرۡ لِيٓ أَمۡرِي\nوَٱحۡلُلۡ عُقۡدَةࣰ مِّن لِّسَانِي\nيَفۡقَهُواْ قَوۡلِي\nوَٱجۡعَل لِّي وَزِيرࣰ ا مِّنۡ أَهۡلِي\nهَٰرُونَ أَخِي\nٱشۡدُدۡ بِهِۦٓ أَزۡرِي\nوَأَشۡرِكۡهُ فِيٓ أَمۡرِي\nكَيۡ نُسَبِّحَكَ كَثِيرࣰ ا\nوَنَذۡكُرَكَ كَثِيرًا",
+      "english": "He said: My Lord, open my heart,\nand make my task easy for me,\nand loosen the knot from my tongue,\nso they may understand my words.\nAppoint for me a helper from my family —\nHarun, my brother.\nStrengthen me through him,\nand let him share in my task,\nso that we may glorify You much,\nand remember You much.",
+      "bengali": "সে বলল, \"হে আমার প্রভু, আমার বুক খুলে দাও,\"\nআমার কাজটা আমার জন্য সহজ করে দাও,\nআর আমার জিভের জট খুলে দাও,\nযাতে আমার কথা তাদের কাছে বোধগম্য হয়।\nআমার পরিবার থেকে আমার জন্য একজন সাহায্যকারী বানাও —\nআমার ভাই হারুন।\nতার মাধ্যমে আমার শক্তি বাড়িয়ে দাও,\nআর তাকে আমার কাজে শরিক করো,\nযাতে আমরা অনেক বেশি তোমার পবিত্রতা ঘোষণা করতে পারি,\nআর অনেক বেশি তোমাকে স্মরণ করতে পারি।"
+    },
+    {
+      "ref": "20:114",
+      "title": "A dua for increase in knowledge",
+      "arabic": "فَتَعَٰلَى ٱللَّهُ ٱلۡمَلِكُ ٱلۡحَقُّۗ وَلَا تَعۡجَلۡ بِٱلۡقُرۡءَانِ مِن قَبۡلِ أَن يُقۡضَىٰٓ إِلَيۡكَ وَحۡيُهُۥۖ وَقُل رَّبِّ زِدۡنِي عِلۡمࣰ ا",
+      "english": "Exalted is Allah, the True King. Do not rush with the Quran before its revelation to you is complete, and say: My Lord, increase me in knowledge.",
+      "bengali": "আল্লাহ, সত্য বাদশাহ, অনেক উঁচুতে। কুরআনের ওহি তোমার কাছে পুরোপুরি আসার আগেই তা নিয়ে তাড়াহুড়ো কোরো না, আর বলো, \"হে আমার প্রভু, আমার জ্ঞান বাড়িয়ে দাও।\""
+    },
+    {
+      "ref": "21:83",
+      "title": "A dua for relief from harm (Ayyub)",
+      "arabic": "۞وَأَيُّوبَ إِذۡ نَادَىٰ رَبَّهُۥٓ أَنِّي مَسَّنِيَ ٱلضُّرُّ وَأَنتَ أَرۡحَمُ ٱلرَّٰحِمِينَ",
+      "english": "And Ayyub — when he called out to his Lord, \"Harm has touched me, and You are the Most Merciful of the merciful.\"",
+      "bengali": "আর আইয়ুব — যখন সে তার রবকে ডেকে বলল, “আমাকে কষ্ট ছুঁয়েছে, আর তুমিই দয়ালুদের মধ্যে সবচেয়ে দয়ালু।”"
+    },
+    {
+      "ref": "21:87",
+      "title": "A dua from the darkness (Yunus)",
+      "arabic": "وَذَا ٱلنُّونِ إِذ ذَّهَبَ مُغَٰضِبࣰ ا فَظَنَّ أَن لَّن نَّقۡدِرَ عَلَيۡهِ فَنَادَىٰ فِي ٱلظُّلُمَٰتِ أَن لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ",
+      "english": "And the man of the fish — when he went away in anger and thought We would not hold him to account, then he called out in the darkness: \"There is no god but You! Glory be to You! I have been one of the wrongdoers.\"",
+      "bengali": "আর মাছের সঙ্গী (ইউনুস) — যখন সে রেগে চলে গেল, আর ভাবল আমরা তার উপর কোনো সংকট আনব না, তখন সে অন্ধকারের ভেতর থেকে ডেকে বলল, “তুমি ছাড়া কোনো উপাস্য নেই, তুমি পবিত্র! আমি সত্যিই জালিমদের একজন ছিলাম।”"
+    },
+    {
+      "ref": "21:89",
+      "title": "A dua for an heir (Zakariya)",
+      "arabic": "وَزَكَرِيَّآ إِذۡ نَادَىٰ رَبَّهُۥ رَبِّ لَا تَذَرۡنِي فَرۡدࣰ ا وَأَنتَ خَيۡرُ ٱلۡوَٰرِثِينَ",
+      "english": "And Zakariya — when he called out to his Lord, \"My Lord, do not leave me alone, and You are the best of inheritors.\"",
+      "bengali": "আর জাকারিয়া — যখন সে তার রবকে ডেকে বলল, “হে আমার রব! আমাকে একা রেখো না, আর তুমিই সবচেয়ে ভালো উত্তরাধিকারী।”"
+    },
+    {
+      "ref": "21:112",
+      "title": "A dua for judgement with truth",
+      "arabic": "قَٰلَ رَبِّ ٱحۡكُم بِٱلۡحَقِّۗ وَرَبُّنَا ٱلرَّحۡمَٰنُ ٱلۡمُسۡتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+      "english": "He said, \"My Lord, judge with truth! And our Lord, the Most Compassionate, is the One whose help is sought against what you describe.\"",
+      "bengali": "তিনি বললেন, “হে আমার রব! সত্য দিয়ে বিচার করো। আর আমাদের রব পরম করুণাময়, তোমরা যা বানিয়ে বলো, তার বিরুদ্ধে তাঁর কাছেই সাহায্য চাওয়া হয়।”"
+    },
+    {
+      "ref": "23:26",
+      "title": "A dua for help against denial (Nuh)",
+      "arabic": "قَالَ رَبِّ ٱنصُرۡنِي بِمَا كَذَّبُونِ",
+      "english": "He said, \"My Lord, help me, for they have denied me.\"",
+      "bengali": "তিনি বললেন, ‘হে আমার রব, তারা আমাকে মিথ্যাবাদী বলেছে বলে আমাকে সাহায্য করো।’"
+    },
+    {
+      "ref": "23:29",
+      "title": "A dua for a blessed landing (Nuh)",
+      "arabic": "وَقُل رَّبِّ أَنزِلۡنِي مُنزَلࣰ ا مُّبَارَكࣰ ا وَأَنتَ خَيۡرُ ٱلۡمُنزِلِينَ",
+      "english": "\"And say, 'My Lord, bring me to a blessed landing, and You are the best of those who bring to land.'\"",
+      "bengali": "‘আর বোলো: হে আমার রব, আমাকে বরকতময় জায়গায় নামিয়ে দাও; তুমিই শ্রেষ্ঠ নামিয়ে দেওয়ার মালিক।’"
+    },
+    {
+      "ref": "23:39",
+      "title": "A dua for help against denial",
+      "arabic": "قَالَ رَبِّ ٱنصُرۡنِي بِمَا كَذَّبُونِ",
+      "english": "He said, \"My Lord, help me, for they have denied me.\"",
+      "bengali": "তিনি বললেন, ‘হে আমার রব, তারা আমাকে মিথ্যাবাদী বলেছে বলে আমাকে সাহায্য করো।’"
+    },
+    {
+      "ref": "23:93–94",
+      "title": "A dua not to be placed among the wrongdoers",
+      "arabic": "قُل رَّبِّ إِمَّا تُرِيَنِّي مَا يُوعَدُونَ\nرَبِّ فَلَا تَجۡعَلۡنِي فِي ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ",
+      "english": "Say, \"My Lord, if You show me what they are promised,\nmy Lord, do not place me among the wrongdoing people.\"",
+      "bengali": "বলো, ‘হে আমার রব, যদি তুমি আমাকে দেখাও, যা তাদের প্রতিশ্রুতি দেওয়া হচ্ছে,\nহে আমার রব, তাহলে আমাকে জালিম জাতির মধ্যে রেখো না।’"
+    },
+    {
+      "ref": "23:97–98",
+      "title": "A dua for refuge from the devils",
+      "arabic": "وَقُل رَّبِّ أَعُوذُ بِكَ مِنۡ هَمَزَٰتِ ٱلشَّيَٰطِينِ\nوَأَعُوذُ بِكَ رَبِّ أَن يَحۡضُرُونِ",
+      "english": "And say, \"My Lord, I seek refuge in You from the whisperings of the devils,\nand I seek refuge in You, my Lord, from their presence.\"",
+      "bengali": "আর বলো, ‘হে আমার রব, আমি শয়তানদের কুমন্ত্রণা থেকে তোমার আশ্রয় চাই।’\n‘আর হে আমার রব, আমি তোমার আশ্রয় চাই, যাতে তারা আমার কাছে না আসে।’"
+    },
+    {
+      "ref": "23:109",
+      "title": "A dua for forgiveness and mercy",
+      "arabic": "إِنَّهُۥ كَانَ فَرِيقࣱ مِّنۡ عِبَادِي يَقُولُونَ رَبَّنَآ ءَامَنَّا فَٱغۡفِرۡ لَنَا وَٱرۡحَمۡنَا وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ",
+      "english": "There was a party of My servants who used to say, 'Our Lord, we believe, so forgive us and have mercy on us, and You are the best of the merciful.'",
+      "bengali": "‘আমার বান্দাদের মধ্যে এক দল ছিল, যারা বলত: হে আমাদের রব, আমরা ঈমান এনেছি; আমাদের ক্ষমা করো আর আমাদের প্রতি দয়া করো; তুমিই শ্রেষ্ঠ দয়ালু।’"
+    },
+    {
+      "ref": "23:118",
+      "title": "A dua for forgiveness and mercy",
+      "arabic": "وَقُل رَّبِّ ٱغۡفِرۡ وَٱرۡحَمۡ وَأَنتَ خَيۡرُ ٱلرَّٰحِمِينَ",
+      "english": "And say, \"My Lord, forgive and have mercy, and You are the best of the merciful.\"",
+      "bengali": "আর বলো, ‘হে আমার রব, ক্ষমা করো আর দয়া করো; তুমিই শ্রেষ্ঠ দয়ালু।’"
+    },
+    {
+      "ref": "25:65–66",
+      "title": "A dua to be spared the punishment of Hell",
+      "arabic": "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا ٱصۡرِفۡ عَنَّا عَذَابَ جَهَنَّمَۖ إِنَّ عَذَابَهَا كَانَ غَرَامًا\nإِنَّهَا سَآءَتۡ مُسۡتَقَرࣰّ ا وَمُقَامࣰ ا",
+      "english": "And those who say, \"Our Lord, turn away from us the punishment of Hell. Its punishment is indeed unending.\"\n\"It is indeed an evil place to settle and to stay.\"",
+      "bengali": "আর যারা বলে, \"হে আমাদের রব! আমাদের কাছ থেকে জাহান্নামের শাস্তি সরিয়ে দিন। নিশ্চয়ই এর শাস্তি চিরস্থায়ী।\"\n\"নিশ্চয়ই এটা বসবাসের আর থাকার খুবই খারাপ জায়গা।\""
+    },
+    {
+      "ref": "25:74",
+      "title": "A dua for righteous spouses and children",
+      "arabic": "وَٱلَّذِينَ يَقُولُونَ رَبَّنَا هَبۡ لَنَا مِنۡ أَزۡوَٰجِنَا وَذُرِّيَّٰتِنَا قُرَّةَ أَعۡيُنࣲ وَٱجۡعَلۡنَا لِلۡمُتَّقِينَ إِمَامًا",
+      "english": "And those who say, \"Our Lord, give us, from our spouses and our children, comfort for our eyes, and make us leaders for those who are mindful of You.\"",
+      "bengali": "আর যারা বলে, \"হে আমাদের রব! আমাদের স্ত্রীদের আর সন্তানদের মধ্য থেকে আমাদের চোখের শীতলতা দান করুন, আর আমাদের মুত্তাকিদের নেতা বানান।\""
+    },
+    {
+      "ref": "26:12–14",
+      "title": "A dua of Musa: fear of denial, and send Harun",
+      "arabic": "قَالَ رَبِّ إِنِّيٓ أَخَافُ أَن يُكَذِّبُونِ\nوَيَضِيقُ صَدۡرِي وَلَا يَنطَلِقُ لِسَانِي فَأَرۡسِلۡ إِلَىٰ هَٰرُونَ\nوَلَهُمۡ عَلَيَّ ذَنۢبࣱ فَأَخَافُ أَن يَقۡتُلُونِ",
+      "english": "He said, \"My Lord, I fear they will call me a liar,\nand my chest will tighten and my tongue will not flow, so send for Harun.\nThey also have a charge against me, so I fear they will kill me.\"",
+      "bengali": "মুসা বলল, \"হে আমার রব! আমি ভয় পাচ্ছি, তারা আমাকে মিথ্যাবাদী বলবে,\nআর আমার বুক সংকুচিত হয়ে যাবে, আমার জিহ্বা চলবে না। তাই হারুনকে পাঠান।\nতাদের কাছে আমার বিরুদ্ধে একটা অভিযোগও আছে, তাই আমি ভয় পাচ্ছি, তারা আমাকে মেরে ফেলবে।\""
+    },
+    {
+      "ref": "26:83–87",
+      "title": "A dua of Ibrahim: wisdom, honour, the Garden, and his father",
+      "arabic": "رَبِّ هَبۡ لِي حُكۡمࣰ ا وَأَلۡحِقۡنِي بِٱلصَّٰلِحِينَ\nوَٱجۡعَل لِّي لِسَانَ صِدۡقࣲ فِي ٱلۡأٓخِرِينَ\nوَٱجۡعَلۡنِي مِن وَرَثَةِ جَنَّةِ ٱلنَّعِيمِ\nوَٱغۡفِرۡ لِأَبِيٓ إِنَّهُۥ كَانَ مِنَ ٱلضَّآلِّينَ\nوَلَا تُخۡزِنِي يَوۡمَ يُبۡعَثُونَ",
+      "english": "\"My Lord, grant me wisdom and join me with the righteous.\nAnd grant me an honoured mention among later generations.\nAnd make me one of those who inherit the Garden of Bliss.\nAnd forgive my father — he was one of those astray.\nAnd do not disgrace me on the Day they are raised up —",
+      "bengali": "\"হে আমার রব! আমাকে প্রজ্ঞা দান করুন, আর আমাকে নেককারদের সঙ্গে মিলিয়ে দিন।\nআর পরবর্তী প্রজন্মের মধ্যে আমার জন্য সুনাম রেখে দিন।\nআর আমাকে নেয়ামতের জান্নাতের উত্তরাধিকারীদের একজন বানান।\nআর আমার বাবাকে মাফ করে দিন — সে তো পথভ্রষ্টদের একজন ছিল।\nআর যেদিন তাদের পুনরুত্থিত করা হবে, সেদিন আমাকে লাঞ্ছিত করবেন না —"
+    },
+    {
+      "ref": "26:117–118",
+      "title": "A dua of Nuh: judge between us and save us",
+      "arabic": "قَالَ رَبِّ إِنَّ قَوۡمِي كَذَّبُونِ\nفَٱفۡتَحۡ بَيۡنِي وَبَيۡنَهُمۡ فَتۡحࣰ ا وَنَجِّنِي وَمَن مَّعِيَ مِنَ ٱلۡمُؤۡمِنِينَ",
+      "english": "He said, \"My Lord, my people have denied me.\nSo judge decisively between me and them, and save me and the believers with me.\"",
+      "bengali": "সে বলল, \"হে আমার রব! আমার জাতি আমাকে মিথ্যা বলেছে।\nতাই আমার আর তাদের মাঝে চূড়ান্ত ফয়সালা করে দিন, আর আমাকে ও আমার সঙ্গে থাকা মুমিনদের বাঁচিয়ে দিন।\""
+    },
+    {
+      "ref": "26:169",
+      "title": "A dua of Lut: save me and my family",
+      "arabic": "رَبِّ نَجِّنِي وَأَهۡلِي مِمَّا يَعۡمَلُونَ",
+      "english": "My Lord, save me and my family from what they do.\"",
+      "bengali": "হে আমার রব! আমাকে আর আমার পরিবারকে তারা যা করে, তা থেকে বাঁচিয়ে দিন।\""
+    },
+    {
+      "ref": "27:19",
+      "title": "A dua of Sulayman: gratitude and righteous deeds",
+      "arabic": "فَتَبَسَّمَ ضَاحِكࣰ ا مِّن قَوۡلِهَا وَقَالَ رَبِّ أَوۡزِعۡنِيٓ أَنۡ أَشۡكُرَ نِعۡمَتَكَ ٱلَّتِيٓ أَنۡعَمۡتَ عَلَيَّ وَعَلَىٰ وَٰلِدَيَّ وَأَنۡ أَعۡمَلَ صَٰلِحࣰ ا تَرۡضَىٰهُ وَأَدۡخِلۡنِي بِرَحۡمَتِكَ فِي عِبَادِكَ ٱلصَّٰلِحِينَ",
+      "english": "He smiled, laughing at what she said, and said, \"My Lord, inspire me to be thankful for Your favour, which You gave me and my parents, and to do good that pleases You, and admit me by Your mercy among Your righteous servants.\"",
+      "bengali": "তিনি তার কথা শুনে হেসে উঠলেন, আর বললেন, “হে আমার প্রতিপালক, আমাকে সামর্থ্য দাও যেন আমি তোমার সেই নিয়ামতের শোকর করতে পারি, যা তুমি আমাকে আর আমার বাবা-মাকে দিয়েছ, আর যেন আমি এমন ভালো কাজ করতে পারি যা তুমি পছন্দ করো, আর তোমার দয়ায় আমাকে তোমার সৎ বান্দাদের মধ্যে শামিল করো।”"
+    },
+    {
+      "ref": "28:16",
+      "title": "A dua of Musa: forgiveness for wronging himself",
+      "arabic": "قَالَ رَبِّ إِنِّي ظَلَمۡتُ نَفۡسِي فَٱغۡفِرۡ لِي فَغَفَرَ لَهُۥٓۚ إِنَّهُۥ هُوَ ٱلۡغَفُورُ ٱلرَّحِيمُ",
+      "english": "He said, \"My Lord, I have wronged myself, so forgive me.\" And He forgave him. He is truly the Most Forgiving, the Most Merciful.",
+      "bengali": "তিনি বললেন, “হে আমার প্রতিপালক, আমি নিজের ওপর জুলুম করেছি, তাই আমাকে ক্ষমা করো।” তখন আল্লাহ তাঁকে ক্ষমা করে দিলেন। নিশ্চয়ই তিনি ক্ষমাশীল, পরম দয়ালু।"
+    },
+    {
+      "ref": "28:21",
+      "title": "A dua of Musa: save me from the wrongdoing people",
+      "arabic": "فَخَرَجَ مِنۡهَا خَآئِفࣰ ا يَتَرَقَّبُۖ قَالَ رَبِّ نَجِّنِي مِنَ ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ",
+      "english": "So he left it, afraid and on his guard. He said, \"My Lord, save me from the wrongdoing people.\"",
+      "bengali": "তিনি ভয়ে ভয়ে, চারদিকে লক্ষ রাখতে রাখতে শহর থেকে বেরিয়ে গেলেন। তিনি বললেন, “হে আমার প্রতিপালক, আমাকে জালিম জাতি থেকে রক্ষা করো।”"
+    },
+    {
+      "ref": "28:24",
+      "title": "A dua of Musa: in need of whatever good You send",
+      "arabic": "فَسَقَىٰ لَهُمَا ثُمَّ تَوَلَّىٰٓ إِلَى ٱلظِّلِّ فَقَالَ رَبِّ إِنِّي لِمَآ أَنزَلۡتَ إِلَيَّ مِنۡ خَيۡرࣲ فَقِيرࣱ‏",
+      "english": "So he watered their flocks for them, then went back to the shade and said, \"My Lord, I am in need of whatever good You send down to me.\"",
+      "bengali": "তখন তিনি তাঁদের পশুদের পানি খাইয়ে দিলেন, তারপর ছায়ায় গিয়ে বসলেন, আর বললেন, “হে আমার প্রতিপালক, তুমি আমার জন্য যে ভালো কিছুই নামিয়ে দাও, আমি তার মুখাপেক্ষী।”"
+    },
+    {
+      "ref": "28:33–34",
+      "title": "A dua of Musa: send Harun with me as a helper",
+      "arabic": "قَالَ رَبِّ إِنِّي قَتَلۡتُ مِنۡهُمۡ نَفۡسࣰ ا فَأَخَافُ أَن يَقۡتُلُونِ\nوَأَخِي هَٰرُونُ هُوَ أَفۡصَحُ مِنِّي لِسَانࣰ ا فَأَرۡسِلۡهُ مَعِيَ رِدۡءࣰ ا يُصَدِّقُنِيٓۖ إِنِّيٓ أَخَافُ أَن يُكَذِّبُونِ",
+      "english": "He said, \"My Lord, I killed one of them, so I fear they will kill me.\nAnd my brother Harun is more eloquent than I am, so send him with me as a helper, to confirm me. I fear they will call me a liar.\"",
+      "bengali": "তিনি বললেন, “হে আমার প্রতিপালক, আমি তাদের একজনকে মেরে ফেলেছি, তাই ভয় হয়, তারা আমাকে মেরে ফেলবে।”\n“আর আমার ভাই হারুন আমার চেয়ে ভালো কথা বলতে পারে। তাই তাঁকে আমার সঙ্গে সাহায্যকারী হিসেবে পাঠাও, যাতে তিনি আমাকে সমর্থন করেন। আমার ভয় হয়, তারা আমাকে মিথ্যাবাদী বলবে।”"
+    },
+    {
+      "ref": "29:30",
+      "title": "A dua of Lut: help me against the corrupting people",
+      "arabic": "قَالَ رَبِّ ٱنصُرۡنِي عَلَى ٱلۡقَوۡمِ ٱلۡمُفۡسِدِينَ",
+      "english": "He said, \"My Lord, help me against the corrupting people.\"",
+      "bengali": "তিনি বললেন, ‘হে আমার রব, এই ফাসাদকারী জাতির বিরুদ্ধে আমাকে সাহায্য করো।’"
+    },
+    {
+      "ref": "32:12",
+      "title": "The guilty plead to be sent back",
+      "arabic": "وَلَوۡ تَرَىٰٓ إِذِ ٱلۡمُجۡرِمُونَ نَاكِسُواْ رُءُوسِهِمۡ عِندَ رَبِّهِمۡ رَبَّنَآ أَبۡصَرۡنَا وَسَمِعۡنَا فَٱرۡجِعۡنَا نَعۡمَلۡ صَٰلِحًا إِنَّا مُوقِنُونَ",
+      "english": "If you could see when the guilty lower their heads before their Lord: \"Our Lord, we have seen and heard. Send us back, and we will do good. We are now certain.\"",
+      "bengali": "তুমি যদি দেখতে, অপরাধীরা যখন তাদের রবের সামনে মাথা নিচু করে বলবে, “হে আমাদের রব! আমরা দেখেছি, আমরা শুনেছি। আমাদের ফিরিয়ে পাঠান, আমরা ভালো কাজ করব। আমরা এখন নিশ্চিত।”"
+    },
+    {
+      "ref": "33:67–68",
+      "title": "A plea against the leaders who led astray",
+      "arabic": "وَقَالُواْ رَبَّنَآ إِنَّآ أَطَعۡنَا سَادَتَنَا وَكُبَرَآءَنَا فَأَضَلُّونَا ٱلسَّبِيلَا۠\nرَبَّنَآ ءَاتِهِمۡ ضِعۡفَيۡنِ مِنَ ٱلۡعَذَابِ وَٱلۡعَنۡهُمۡ لَعۡنࣰ ا كَبِيرࣰ ا",
+      "english": "And they will say, 'Our Lord, we obeyed our leaders and our great ones, and they led us astray from the way.'\nOur Lord, give them double the punishment and curse them with a great curse.",
+      "bengali": "আর তারা বলবে, “হে আমাদের রব! আমরা আমাদের নেতাদের আর বড়দের আনুগত্য করেছিলাম, আর তারা আমাদের পথ থেকে ভুল পথে নিয়ে গিয়েছিল।”\n“হে আমাদের রব! তাদের দ্বিগুণ শাস্তি দাও, আর তাদের বড় অভিশাপ দাও।”"
+    },
+    {
+      "ref": "34:19",
+      "title": "The people of Sheba ask for longer journeys",
+      "arabic": "فَقَالُواْ رَبَّنَا بَٰعِدۡ بَيۡنَ أَسۡفَارِنَا وَظَلَمُوٓاْ أَنفُسَهُمۡ فَجَعَلۡنَٰهُمۡ أَحَادِيثَ وَمَزَّقۡنَٰهُمۡ كُلَّ مُمَزَّقٍۚ إِنَّ فِي ذَٰلِكَ لَأٓيَٰتࣲ لِّكُلِّ صَبَّارࣲ شَكُورࣲ‏",
+      "english": "But they said, 'Our Lord, make the distances of our journeys longer,' and they wronged themselves. So We made them into tales, and scattered them completely. In that there are signs for every patient and grateful person.",
+      "bengali": "কিন্তু তারা বলল, “হে আমাদের রব, আমাদের সফরের দূরত্ব বাড়িয়ে দাও,” আর তারা নিজেদের ওপর জুলুম করল। তাই আমরা তাদের গল্পের বিষয় বানিয়ে দিলাম, আর তাদের পুরোপুরি ছড়িয়ে-ছিটিয়ে দিলাম। এতে নিদর্শন আছে প্রত্যেক ধৈর্যশীল আর কৃতজ্ঞ মানুষের জন্য।"
+    },
+    {
+      "ref": "35:37",
+      "title": "The people of the Fire cry out to be taken out",
+      "arabic": "وَهُمۡ يَصۡطَرِخُونَ فِيهَا رَبَّنَآ أَخۡرِجۡنَا نَعۡمَلۡ صَٰلِحًا غَيۡرَ ٱلَّذِي كُنَّا نَعۡمَلُۚ أَوَلَمۡ نُعَمِّرۡكُم مَّا يَتَذَكَّرُ فِيهِ مَن تَذَكَّرَ وَجَآءَكُمُ ٱلنَّذِيرُۖ فَذُوقُواْ فَمَا لِلظَّٰلِمِينَ مِن نَّصِيرٍ",
+      "english": "They will cry out in it, 'Our Lord, take us out, and we will do good, not what we used to do.' 'Did We not give you a life long enough for whoever would remember to remember, and the warner came to you? So taste it. The wrongdoers have no helper.'",
+      "bengali": "আর তারা সেখানে চিৎকার করে বলবে, “হে আমাদের রব, আমাদের বের করে দাও, আমরা ভালো কাজ করব, যা করতাম তা নয়।” “আমরা কি তোমাদের এতটা আয়ু দিইনি, যাতে যে মনে রাখতে চায় সে মনে রাখতে পারত, আর তোমাদের কাছে সতর্ককারীও এসেছিল? তাই স্বাদ নাও। জালিমদের কোনো সাহায্যকারী নেই।”"
+    },
+    {
+      "ref": "37:100",
+      "title": "Ibrahim asks for a righteous child",
+      "arabic": "رَبِّ هَبۡ لِي مِنَ ٱلصَّٰلِحِينَ",
+      "english": "My Lord, grant me a righteous child.\"",
+      "bengali": "হে আমার প্রতিপালক, আমাকে একজন সৎ সন্তান দাও।\""
+    },
+    {
+      "ref": "38:16",
+      "title": "The disbelievers demand their share hastened",
+      "arabic": "وَقَالُواْ رَبَّنَا عَجِّل لَّنَا قِطَّنَا قَبۡلَ يَوۡمِ ٱلۡحِسَابِ",
+      "english": "They say, \"Our Lord, hasten our share for us, before the Day of Reckoning.\"",
+      "bengali": "তারা বলে, \"হে আমাদের প্রতিপালক, হিসাবের দিনের আগেই আমাদের ভাগটা তাড়াতাড়ি দিয়ে দাও।\""
+    },
+    {
+      "ref": "38:35",
+      "title": "Sulayman asks for forgiveness and a kingdom",
+      "arabic": "قَالَ رَبِّ ٱغۡفِرۡ لِي وَهَبۡ لِي مُلۡكࣰ ا لَّا يَنۢبَغِي لِأَحَدࣲ مِّنۢ بَعۡدِيٓۖ إِنَّكَ أَنتَ ٱلۡوَهَّابُ",
+      "english": "He said, \"My Lord, forgive me, and grant me a kingdom that will belong to no one after me. You are the Generous Giver.\"",
+      "bengali": "তিনি বললেন, \"হে আমার প্রতিপালক, আমাকে ক্ষমা করো, আর আমাকে এমন রাজত্ব দাও, যা আমার পরে আর কারো হবে না। তুমিই মহাদাতা।\""
+    },
+    {
+      "ref": "38:41",
+      "title": "Ayyub's plea in hardship",
+      "arabic": "وَٱذۡكُرۡ عَبۡدَنَآ أَيُّوبَ إِذۡ نَادَىٰ رَبَّهُۥٓ أَنِّي مَسَّنِيَ ٱلشَّيۡطَٰنُ بِنُصۡبࣲ وَعَذَابٍ",
+      "english": "And remember Our servant Ayyub, when he called to his Lord, \"Satan has touched me with hardship and torment.\"",
+      "bengali": "আর আমাদের বান্দা আইয়ুবকে মনে করো, যখন তিনি তাঁর প্রতিপালককে ডেকে বললেন, \"শয়তান আমাকে কষ্ট আর যন্ত্রণা দিয়ে ছুঁয়েছে।\""
+    },
+    {
+      "ref": "38:61",
+      "title": "A plea to double the punishment of those who misled",
+      "arabic": "قَالُواْ رَبَّنَا مَن قَدَّمَ لَنَا هَٰذَا فَزِدۡهُ عَذَابࣰ ا ضِعۡفࣰ ا فِي ٱلنَّارِ",
+      "english": "They will say, \"Our Lord, whoever brought this upon us, double their punishment in the Fire.\"",
+      "bengali": "তারা বলবে, \"হে আমাদের প্রতিপালক, যে এটা আমাদের সামনে এনেছে, আগুনে তার শাস্তি দ্বিগুণ করে দাও।\""
+    },
+    {
+      "ref": "38:79",
+      "title": "Iblis asks for respite",
+      "arabic": "قَالَ رَبِّ فَأَنظِرۡنِيٓ إِلَىٰ يَوۡمِ يُبۡعَثُونَ",
+      "english": "He said, \"My Lord, grant me respite until the Day they are raised.\"",
+      "bengali": "সে বলল, \"হে আমার প্রতিপালক, যেদিন তাদের আবার জীবিত করা হবে, সেদিন পর্যন্ত আমাকে অবকাশ দাও।\""
+    },
+    {
+      "ref": "39:46",
+      "title": "A call upon Allah, the Judge between His servants",
+      "arabic": "قُلِ ٱللَّهُمَّ فَاطِرَ ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ عَٰلِمَ ٱلۡغَيۡبِ وَٱلشَّهَٰدَةِ أَنتَ تَحۡكُمُ بَيۡنَ عِبَادِكَ فِي مَا كَانُواْ فِيهِ يَخۡتَلِفُونَ",
+      "english": "Say, \"O Allah, Originator of the heavens and the earth, Knower of the unseen and the seen, You will judge between Your servants in what they used to differ about.\"",
+      "bengali": "বলো, \"হে আল্লাহ, আকাশমণ্ডলী আর পৃথিবীর স্রষ্টা, অদৃশ্য আর দৃশ্যের জ্ঞানী, তুমি তোমার বান্দাদের মাঝে বিচার করবে, যে বিষয়ে তারা মতভেদ করত।\""
+    },
+    {
+      "ref": "40:7–9",
+      "title": "The angels pray for the believers",
+      "arabic": "ٱلَّذِينَ يَحۡمِلُونَ ٱلۡعَرۡشَ وَمَنۡ حَوۡلَهُۥ يُسَبِّحُونَ بِحَمۡدِ رَبِّهِمۡ وَيُؤۡمِنُونَ بِهِۦ وَيَسۡتَغۡفِرُونَ لِلَّذِينَ ءَامَنُواْۖ رَبَّنَا وَسِعۡتَ كُلَّ شَيۡءࣲ رَّحۡمَةࣰ وَعِلۡمࣰ ا فَٱغۡفِرۡ لِلَّذِينَ تَابُواْ وَٱتَّبَعُواْ سَبِيلَكَ وَقِهِمۡ عَذَابَ ٱلۡجَحِيمِ\nرَبَّنَا وَأَدۡخِلۡهُمۡ جَنَّٰتِ عَدۡنٍ ٱلَّتِي وَعَدتَّهُمۡ وَمَن صَلَحَ مِنۡ ءَابَآئِهِمۡ وَأَزۡوَٰجِهِمۡ وَذُرِّيَّٰتِهِمۡۚ إِنَّكَ أَنتَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ\nوَقِهِمُ ٱلسَّيِّـَٔاتِۚ وَمَن تَقِ ٱلسَّيِّـَٔاتِ يَوۡمَئِذࣲ فَقَدۡ رَحِمۡتَهُۥۚ وَذَٰلِكَ هُوَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ",
+      "english": "Those who carry the Throne, and those around it, glorify their Lord with praise, believe in Him, and ask forgiveness for those who believe: \"Our Lord, You embrace all things in mercy and knowledge, so forgive those who repent and follow Your way, and protect them from the punishment of Hell.\nOur Lord, admit them to the Gardens of Eden You promised them, and the righteous among their forefathers, their spouses, and their offspring. You are the Mighty, the All-Wise.\nProtect them from evil deeds. Whoever You protect from evil deeds on that Day, You have surely had mercy on him. That is the great triumph.\"",
+      "bengali": "যারা আরশ বহন করে এবং যারা তার আশেপাশে আছে, তারা তাদের রবের প্রশংসা করে তাসবিহ পাঠ করে, তাঁর উপর ঈমান রাখে এবং ঈমানদারদের জন্য ক্ষমা চায়: হে আমাদের রব! তোমার দয়া ও জ্ঞান সবকিছুকে ঘিরে রেখেছে। তাই যারা তওবা করেছে এবং তোমার পথ অনুসরণ করেছে, তাদের ক্ষমা করো এবং জাহান্নামের শাস্তি থেকে তাদের রক্ষা করো।\nহে আমাদের রব! তাদের চিরস্থায়ী জান্নাতে প্রবেশ করাও, যার ওয়াদা তুমি তাদের করেছ — আর তাদের বাবা-মা, স্ত্রী ও সন্তানদের মধ্যে যারা সৎকর্ম করেছে, তাদেরও। নিশ্চয়ই তুমি মহাপরাক্রমশালী, মহাজ্ঞানী।\nআর তাদের পাপ থেকে রক্ষা করো। যাকে তুমি সেদিন পাপ থেকে রক্ষা করবে, তাকে তুমি দয়া করেছ। আর এটাই সবচেয়ে বড় সাফল্য।"
+    },
+    {
+      "ref": "40:11",
+      "title": "The disbelievers confess and ask for a way out",
+      "arabic": "قَالُواْ رَبَّنَآ أَمَتَّنَا ٱثۡنَتَيۡنِ وَأَحۡيَيۡتَنَا ٱثۡنَتَيۡنِ فَٱعۡتَرَفۡنَا بِذُنُوبِنَا فَهَلۡ إِلَىٰ خُرُوجࣲ مِّن سَبِيلࣲ‏",
+      "english": "They will say, \"Our Lord, You made us die twice and gave us life twice, and we have confessed our sins. Is there any way out?\"",
+      "bengali": "তারা বলবে, হে আমাদের রব! তুমি আমাদের দুইবার মৃত্যু দিয়েছ আর দুইবার জীবন দিয়েছ। এখন আমরা আমাদের গুনাহ স্বীকার করছি — বের হওয়ার কি কোনো উপায় আছে?"
+    },
+    {
+      "ref": "40:27",
+      "title": "Musa seeks refuge in Allah",
+      "arabic": "وَقَالَ مُوسَىٰٓ إِنِّي عُذۡتُ بِرَبِّي وَرَبِّكُم مِّن كُلِّ مُتَكَبِّرࣲ لَّا يُؤۡمِنُ بِيَوۡمِ ٱلۡحِسَابِ",
+      "english": "Musa said, \"I seek refuge in my Lord and your Lord from every proud one who does not believe in the Day of Reckoning.\"",
+      "bengali": "মূসা বলল, আমি আমার রব ও তোমাদের রবের কাছে আশ্রয় চাইছি, প্রত্যেক অহংকারী থেকে যে হিসাবের দিনে বিশ্বাস করে না।"
+    },
+    {
+      "ref": "41:29",
+      "title": "The disbelievers' plea to see those who misled them",
+      "arabic": "وَقَالَ ٱلَّذِينَ كَفَرُواْ رَبَّنَآ أَرِنَا ٱلَّذَيۡنِ أَضَلَّانَا مِنَ ٱلۡجِنِّ وَٱلۡإِنسِ نَجۡعَلۡهُمَا تَحۡتَ أَقۡدَامِنَا لِيَكُونَا مِنَ ٱلۡأَسۡفَلِينَ",
+      "english": "Those who disbelieve will say, “Our Lord, show us those who led us astray, from among jinn and humans, so we may put them under our feet, that they may be among the lowest.”",
+      "bengali": "অস্বীকারকারীরা বলবে, হে আমাদের রব! জিন ও মানুষের মধ্যে যারা আমাদের পথভ্রষ্ট করেছিল, তাদের আমাদের দেখিয়ে দাও, যাতে আমরা তাদের পায়ের নিচে রাখতে পারি, যাতে তারা সবচেয়ে নিচে থাকে।"
+    },
+    {
+      "ref": "44:12",
+      "title": "A dua for the punishment to be lifted",
+      "arabic": "رَّبَّنَا ٱكۡشِفۡ عَنَّا ٱلۡعَذَابَ إِنَّا مُؤۡمِنُونَ",
+      "english": "“Our Lord, lift this punishment from us — we believe.”",
+      "bengali": "(তারা বলবে,) \"হে আমাদের রব! আমাদের ওপর থেকে শাস্তি সরিয়ে নাও। আমরা বিশ্বাস করব।\""
+    },
+    {
+      "ref": "46:15",
+      "title": "A dua at forty for gratitude and righteous offspring",
+      "arabic": "وَوَصَّيۡنَا ٱلۡإِنسَٰنَ بِوَٰلِدَيۡهِ إِحۡسَٰنًاۖ حَمَلَتۡهُ أُمُّهُۥ كُرۡهࣰ ا وَوَضَعَتۡهُ كُرۡهࣰ اۖ وَحَمۡلُهُۥ وَفِصَٰلُهُۥ ثَلَٰثُونَ شَهۡرًاۚ حَتَّىٰٓ إِذَا بَلَغَ أَشُدَّهُۥ وَبَلَغَ أَرۡبَعِينَ سَنَةࣰ قَالَ رَبِّ أَوۡزِعۡنِيٓ أَنۡ أَشۡكُرَ نِعۡمَتَكَ ٱلَّتِيٓ أَنۡعَمۡتَ عَلَيَّ وَعَلَىٰ وَٰلِدَيَّ وَأَنۡ أَعۡمَلَ صَٰلِحࣰ ا تَرۡضَىٰهُ وَأَصۡلِحۡ لِي فِي ذُرِّيَّتِيٓۖ إِنِّي تُبۡتُ إِلَيۡكَ وَإِنِّي مِنَ ٱلۡمُسۡلِمِينَ",
+      "english": "We have commanded man to be good to his parents. His mother carried him with hardship, and gave birth to him with hardship, and his bearing and weaning are thirty months. Until, when he reaches his full strength and reaches forty years, he says, \"My Lord, inspire me to be thankful for Your blessing that You have given me and my parents, and to do good deeds that please You, and make my offspring righteous for me. I have turned to You in repentance, and I am one of those who submit.\"",
+      "bengali": "আমরা মানুষকে তার মা-বাবার সঙ্গে ভালো ব্যবহারের নির্দেশ দিয়েছি। তার মা কষ্ট করে তাকে গর্ভে ধারণ করেছেন, আর কষ্ট করে তাকে জন্ম দিয়েছেন। তাকে গর্ভে ধারণ আর দুধ ছাড়ানো — মোট ত্রিশ মাস। শেষে যখন সে পূর্ণ শক্তিতে পৌঁছায় আর চল্লিশ বছর বয়সে পৌঁছায়, তখন সে বলে, \"হে আমার রব! আমাকে তৌফিক দাও, যাতে আমি তোমার সেই অনুগ্রহের শুকরিয়া আদায় করতে পারি, যা তুমি আমার ওপর আর আমার মা-বাবার ওপর করেছ, আর যাতে আমি এমন ভালো কাজ করতে পারি, যাতে তুমি খুশি হও, আর আমার সন্তানদের ভালো করে দাও। আমি তোমার দিকে ফিরে এলাম, আর আমি মুসলিমদের একজন।\""
+    },
+    {
+      "ref": "54:10",
+      "title": "Nuh's dua for help when overwhelmed",
+      "arabic": "فَدَعَا رَبَّهُۥٓ أَنِّي مَغۡلُوبࣱ فَٱنتَصِرۡ",
+      "english": "So he called out to his Lord, 'I am overwhelmed — help me.'",
+      "bengali": "তখন তিনি তাঁর রবকে ডাকলেন, আমি হেরে গেছি, তাই তুমি সাহায্য করো।"
+    },
+    {
+      "ref": "59:10",
+      "title": "A dua for forgiveness and hearts free of hatred",
+      "arabic": "وَٱلَّذِينَ جَآءُو مِنۢ بَعۡدِهِمۡ يَقُولُونَ رَبَّنَا ٱغۡفِرۡ لَنَا وَلِإِخۡوَٰنِنَا ٱلَّذِينَ سَبَقُونَا بِٱلۡإِيمَٰنِ وَلَا تَجۡعَلۡ فِي قُلُوبِنَا غِلࣰّ ا لِّلَّذِينَ ءَامَنُواْ رَبَّنَآ إِنَّكَ رَءُوفࣱ رَّحِيمٌ",
+      "english": "And those who came after them say, “Our Lord, forgive us and our brothers who believed before us, and do not place any hatred in our hearts towards those who believe. Our Lord, You are Compassionate, Merciful.”",
+      "bengali": "আর যারা তাদের পরে এসেছে, তারা বলে, 'হে আমাদের প্রতিপালক, আমাদের ক্ষমা করুন, আর আমাদের সেই ভাইদেরও, যারা ঈমানের ক্ষেত্রে আমাদের আগে চলে গেছে। আর আমাদের হৃদয়ে ঈমানদারদের প্রতি কোনো বিদ্বেষ রাখবেন না। হে আমাদের প্রতিপালক, নিশ্চয়ই আপনি স্নেহশীল, দয়ালু।'"
+    },
+    {
+      "ref": "60:4–5",
+      "title": "Ibrahim's dua of trust and forgiveness",
+      "arabic": "قَدۡ كَانَتۡ لَكُمۡ أُسۡوَةٌ حَسَنَةࣱ فِيٓ إِبۡرَٰهِيمَ وَٱلَّذِينَ مَعَهُۥٓ إِذۡ قَالُواْ لِقَوۡمِهِمۡ إِنَّا بُرَءَٰٓؤُاْ مِنكُمۡ وَمِمَّا تَعۡبُدُونَ مِن دُونِ ٱللَّهِ كَفَرۡنَا بِكُمۡ وَبَدَا بَيۡنَنَا وَبَيۡنَكُمُ ٱلۡعَدَٰوَةُ وَٱلۡبَغۡضَآءُ أَبَدًا حَتَّىٰ تُؤۡمِنُواْ بِٱللَّهِ وَحۡدَهُۥٓ إِلَّا قَوۡلَ إِبۡرَٰهِيمَ لِأَبِيهِ لَأَسۡتَغۡفِرَنَّ لَكَ وَمَآ أَمۡلِكُ لَكَ مِنَ ٱللَّهِ مِن شَيۡءࣲۖ رَّبَّنَا عَلَيۡكَ تَوَكَّلۡنَا وَإِلَيۡكَ أَنَبۡنَا وَإِلَيۡكَ ٱلۡمَصِيرُ\nرَبَّنَا لَا تَجۡعَلۡنَا فِتۡنَةࣰ لِّلَّذِينَ كَفَرُواْ وَٱغۡفِرۡ لَنَا رَبَّنَآۖ إِنَّكَ أَنتَ ٱلۡعَزِيزُ ٱلۡحَكِيمُ",
+      "english": "You have a good example in Ibrahim and those with him, when they said to their people, “We are free of you and of what you worship besides Allah. We disbelieve in you, and enmity and hatred have appeared between us and you forever, until you believe in Allah alone” — except for Ibrahim's words to his father, “I will surely ask forgiveness for you, but I have no power to help you against Allah at all.” “Our Lord, in You we put our trust, to You we turn, and to You is the return.”\n“Our Lord, do not make us a trial for those who disbelieve, and forgive us, our Lord. You are the Almighty, the All-Wise.”",
+      "bengali": "ইবরাহীম আর তাঁর সঙ্গে যারা ছিল, তাদের মধ্যে তোমাদের জন্য উত্তম আদর্শ আছে — যখন তারা তাদের জাতিকে বলেছিল, 'আমরা তোমাদের কাছ থেকে আর আল্লাহ ছাড়া তোমরা যাদের ইবাদত করো, তাদের কাছ থেকে মুক্ত। আমরা তোমাদের অস্বীকার করি, আর আমাদের ও তোমাদের মধ্যে চিরকাল শত্রুতা আর ঘৃণা দেখা দিয়েছে, যতক্ষণ না তোমরা এক আল্লাহর উপর ঈমান আনো।' তবে ইবরাহীম তাঁর বাবাকে যা বলেছিলেন, তা ছাড়া — 'আমি অবশ্যই তোমার জন্য ক্ষমা চাইব, আর আল্লাহর কাছে তোমার ব্যাপারে আমার কোনো ক্ষমতা নেই।' 'হে আমাদের প্রতিপালক, আমরা আপনার উপরই ভরসা করেছি, আপনার দিকেই ফিরেছি, আর আপনার কাছেই ফিরে যেতে হবে।'\n'হে আমাদের প্রতিপালক, আমাদের কাফিরদের জন্য পরীক্ষার কারণ বানাবেন না, আর আমাদের ক্ষমা করুন, হে আমাদের প্রতিপালক। নিশ্চয়ই আপনি পরাক্রমশালী, প্রজ্ঞাময়।'"
+    },
+    {
+      "ref": "63:10",
+      "title": "A plea for a little more time to give charity and be righteous",
+      "arabic": "وَأَنفِقُواْ مِن مَّا رَزَقۡنَٰكُم مِّن قَبۡلِ أَن يَأۡتِيَ أَحَدَكُمُ ٱلۡمَوۡتُ فَيَقُولَ رَبِّ لَوۡلَآ أَخَّرۡتَنِيٓ إِلَىٰٓ أَجَلࣲ قَرِيبࣲ فَأَصَّدَّقَ وَأَكُن مِّنَ ٱلصَّٰلِحِينَ",
+      "english": "Spend from what We have provided for you before death comes to one of you and he says, 'My Lord, if only You would delay me for a little while, so I could give charity and be among the righteous.'",
+      "bengali": "আমরা তোমাদের যা দিয়েছি, তা থেকে খরচ করো — তার আগে, যখন তোমাদের কারো মৃত্যু এসে যাবে আর সে বলবে, “হে আমার রব, আমাকে যদি আরেকটু সময় দিতে, তাহলে আমি দান করতাম আর সৎ লোকদের একজন হতাম।”"
+    },
+    {
+      "ref": "66:8",
+      "title": "A dua for perfected light and forgiveness on the Day",
+      "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ تُوبُوٓاْ إِلَى ٱللَّهِ تَوۡبَةࣰ نَّصُوحًا عَسَىٰ رَبُّكُمۡ أَن يُكَفِّرَ عَنكُمۡ سَيِّـَٔاتِكُمۡ وَيُدۡخِلَكُمۡ جَنَّٰتࣲ تَجۡرِي مِن تَحۡتِهَا ٱلۡأَنۡهَٰرُ يَوۡمَ لَا يُخۡزِي ٱللَّهُ ٱلنَّبِيَّ وَٱلَّذِينَ ءَامَنُواْ مَعَهُۥۖ نُورُهُمۡ يَسۡعَىٰ بَيۡنَ أَيۡدِيهِمۡ وَبِأَيۡمَٰنِهِمۡ يَقُولُونَ رَبَّنَآ أَتۡمِمۡ لَنَا نُورَنَا وَٱغۡفِرۡ لَنَآۖ إِنَّكَ عَلَىٰ كُلِّ شَيۡءࣲ قَدِيرࣱ‏",
+      "english": "O you who believe, turn to Allah in sincere repentance. Perhaps your Lord will wipe away your misdeeds and admit you into gardens with rivers flowing beneath them, on the Day when Allah will not disgrace the Prophet and those who believed with him. Their light will run before them and on their right, and they will say, 'Our Lord, perfect our light for us and forgive us. You have power over all things.'",
+      "bengali": "হে ঈমানদারগণ, আল্লাহর কাছে খাঁটি তওবা করো। হয়তো তোমাদের রব তোমাদের পাপ মুছে দেবেন আর তোমাদের এমন জান্নাতে ঢোকাবেন, যার নিচ দিয়ে নদী বয়ে চলছে — সেদিন আল্লাহ নবি আর তাঁর সঙ্গে ঈমানদারদের লজ্জিত করবেন না। তাদের আলো তাদের সামনে আর ডান দিকে ছুটবে, আর তারা বলবে, “হে আমাদের রব, আমাদের আলো পূর্ণ করে দাও আর আমাদের ক্ষমা করো। নিশ্চয়ই তুমি সবকিছুর ওপর ক্ষমতাবান।”"
+    },
+    {
+      "ref": "66:11",
+      "title": "The wife of Pharaoh's dua for a house in Paradise and deliverance",
+      "arabic": "وَضَرَبَ ٱللَّهُ مَثَلࣰ ا لِّلَّذِينَ ءَامَنُواْ ٱمۡرَأَتَ فِرۡعَوۡنَ إِذۡ قَالَتۡ رَبِّ ٱبۡنِ لِي عِندَكَ بَيۡتࣰ ا فِي ٱلۡجَنَّةِ وَنَجِّنِي مِن فِرۡعَوۡنَ وَعَمَلِهِۦ وَنَجِّنِي مِنَ ٱلۡقَوۡمِ ٱلظَّٰلِمِينَ",
+      "english": "And Allah sets forth an example for those who believe: the wife of Pharaoh, when she said, 'My Lord, build for me a house near You in Paradise, and save me from Pharaoh and his deeds, and save me from the wrongdoing people.'",
+      "bengali": "আর আল্লাহ ঈমানদারদের জন্য একটা উদাহরণ দিয়েছেন: ফেরাউনের স্ত্রী — যখন তিনি বললেন, “হে আমার রব, তোমার কাছে জান্নাতে আমার জন্য একটা ঘর বানিয়ে দাও, আর আমাকে ফেরাউন আর তার কাজ থেকে বাঁচাও, আর জালিম লোকদের থেকে বাঁচাও।”"
+    },
+    {
+      "ref": "71:26",
+      "title": "Nuh's dua that no disbeliever be left on the earth",
+      "arabic": "وَقَالَ نُوحࣱ رَّبِّ لَا تَذَرۡ عَلَى ٱلۡأَرۡضِ مِنَ ٱلۡكَٰفِرِينَ دَيَّارًا",
+      "english": "And Nuh said, 'My Lord, do not leave a single disbeliever on the earth.",
+      "bengali": "আর নুহ বললেন, “হে আমার রব! পৃথিবীতে কাফেরদের কাউকে বেঁচে থাকতে দিও না।"
+    },
+    {
+      "ref": "71:28",
+      "title": "Nuh's dua for forgiveness for himself, his parents and the believers",
+      "arabic": "رَّبِّ ٱغۡفِرۡ لِي وَلِوَٰلِدَيَّ وَلِمَن دَخَلَ بَيۡتِيَ مُؤۡمِنࣰ ا وَلِلۡمُؤۡمِنِينَ وَٱلۡمُؤۡمِنَٰتِۖ وَلَا تَزِدِ ٱلظَّٰلِمِينَ إِلَّا تَبَارَۢا",
+      "english": "'My Lord, forgive me and my parents, and whoever enters my house as a believer, and the believing men and the believing women. And increase the wrongdoers only in ruin.'",
+      "bengali": "হে আমার রব! আমাকে, আমার বাবা-মাকে, আমার ঘরে ঈমান নিয়ে যে ঢুকেছে তাকে, আর সব মুমিন পুরুষ ও মুমিন নারীকে ক্ষমা করো। আর জালিমদের ধ্বংস ছাড়া আর কিছুই বাড়িয়ে দিও না।”"
+    },
+    {
+      "ref": "113:1-5",
+      "title": "Seeking refuge in the Lord of the daybreak",
+      "arabic": "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ\nمِن شَرِّ مَا خَلَقَ\nوَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ\nوَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِي ٱلۡعُقَدِ\nوَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+      "english": "Say, 'I seek refuge in the Lord of the daybreak,\nfrom the evil of what He has created,\nand from the evil of darkness when it closes in,\nand from the evil of those who blow on knots,\nand from the evil of the envious when they envy.'",
+      "bengali": "বলো: আমি ভোরের রবের কাছে আশ্রয় চাই,\nতিনি যা কিছু সৃষ্টি করেছেন, তার অনিষ্ট থেকে,\nআর অন্ধকার রাতের অনিষ্ট থেকে, যখন তা ছেয়ে যায়,\nআর গিঁটে ফুঁ দেওয়া জাদুকরদের অনিষ্ট থেকে,\nআর হিংসুকের অনিষ্ট থেকে, যখন সে হিংসা করে।"
+    },
+    {
+      "ref": "114:1-6",
+      "title": "Seeking refuge in the Lord of mankind",
+      "arabic": "قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ\nمَلِكِ ٱلنَّاسِ\nإِلَٰهِ ٱلنَّاسِ\nمِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ\nٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ\nمِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ",
+      "english": "Say, 'I seek refuge in the Lord of mankind,\nthe King of mankind,\nthe Allah of mankind,\nfrom the evil of the whisperer who slips away,\nwho whispers into the hearts of people,\nfrom among the jinn and mankind.'",
+      "bengali": "বলো: আমি মানুষের রবের কাছে আশ্রয় চাই,\nমানুষের বাদশাহের কাছে,\nমানুষের ইলাহের কাছে,\nলুকিয়ে থাকা কুমন্ত্রণাদানকারীর অনিষ্ট থেকে,\nযে মানুষের বুকে কুমন্ত্রণা দেয়,\nজিনদের মধ্য থেকে হোক বা মানুষের মধ্য থেকে।"
+    }
+  ]
+}

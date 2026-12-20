@@ -1,0 +1,1069 @@
+{
+  "groups": [
+    {
+      "group": "Wisdom",
+      "file": "wisdom.json",
+      "entries": [
+        {
+          "title": "Gratitude",
+          "verses": [
+            "2:152",
+            "2:172",
+            "14:7",
+            "16:114",
+            "27:40",
+            "31:12",
+            "34:13"
+          ]
+        },
+        {
+          "title": "Charity and Giving",
+          "verses": [
+            "2:261",
+            "2:267",
+            "2:271",
+            "2:274",
+            "3:92",
+            "57:18",
+            "63:10"
+          ]
+        },
+        {
+          "title": "Forgiveness",
+          "verses": [
+            "42:40",
+            "24:22",
+            "3:134",
+            "7:199",
+            "42:43",
+            "64:14"
+          ]
+        },
+        {
+          "title": "Honesty and Truthfulness",
+          "verses": [
+            "33:70",
+            "9:119",
+            "2:42",
+            "17:36",
+            "49:6",
+            "61:2",
+            "61:3"
+          ]
+        },
+        {
+          "title": "Humility",
+          "verses": [
+            "25:63",
+            "31:18",
+            "31:19",
+            "17:37",
+            "7:55",
+            "16:23",
+            "57:23"
+          ]
+        },
+        {
+          "title": "Trust in Allah",
+          "verses": [
+            "3:159",
+            "65:3",
+            "9:51",
+            "14:11",
+            "33:3",
+            "3:160"
+          ]
+        },
+        {
+          "title": "Seeking Knowledge and Reflection",
+          "verses": [
+            "39:9",
+            "20:114",
+            "3:190",
+            "3:191",
+            "30:24",
+            "96:1",
+            "96:5"
+          ]
+        },
+        {
+          "title": "Self-Control and Guarding the Tongue",
+          "verses": [
+            "50:18",
+            "25:72",
+            "17:53",
+            "49:11",
+            "49:12",
+            "23:3",
+            "33:70",
+            "25:63"
+          ]
+        },
+        {
+          "title": "Compassion and Mercy",
+          "verses": [
+            "21:107",
+            "90:17",
+            "17:24",
+            "6:54",
+            "3:159",
+            "7:156"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Hereafter",
+      "file": "hereafter.json",
+      "entries": [
+        {
+          "title": "Death and the Barrier",
+          "verses": [
+            "3:185",
+            "23:99",
+            "23:100",
+            "39:42",
+            "56:83",
+            "56:84",
+            "56:85",
+            "56:86",
+            "56:87",
+            "62:8"
+          ]
+        },
+        {
+          "title": "Resurrection and the Day",
+          "verses": [
+            "22:7",
+            "23:16",
+            "36:51",
+            "36:79",
+            "39:68",
+            "50:20",
+            "56:1",
+            "75:1"
+          ]
+        },
+        {
+          "title": "The Reckoning and the Records",
+          "verses": [
+            "17:13",
+            "18:49",
+            "21:47",
+            "23:102",
+            "69:19",
+            "69:25",
+            "84:7",
+            "99:7"
+          ]
+        },
+        {
+          "title": "Intercession",
+          "verses": [
+            "2:48",
+            "2:123",
+            "10:3",
+            "19:87",
+            "20:109",
+            "34:23",
+            "39:44",
+            "53:26"
+          ]
+        },
+        {
+          "title": "Paradise — What Is In It",
+          "verses": [
+            "2:25",
+            "4:57",
+            "9:72",
+            "32:17",
+            "47:15",
+            "55:46",
+            "56:12",
+            "76:13"
+          ]
+        },
+        {
+          "title": "Hell — Its Warnings",
+          "verses": [
+            "2:24",
+            "4:56",
+            "14:16",
+            "22:19",
+            "25:12",
+            "67:7",
+            "74:27",
+            "78:21"
+          ]
+        },
+        {
+          "title": "The Meeting with Allah",
+          "verses": [
+            "2:46",
+            "2:223",
+            "18:110",
+            "29:5",
+            "75:22",
+            "75:23",
+            "83:15",
+            "89:28"
+          ]
+        },
+        {
+          "title": "The Hereafter — In General",
+          "verses": [
+            "2:4",
+            "29:64",
+            "31:4",
+            "40:39",
+            "87:17",
+            "92:13",
+            "93:4",
+            "75:21"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Faith and Belief",
+      "file": "faith-and-belief.json",
+      "entries": [
+        {
+          "title": "Oneness of Allah (Tawhid)",
+          "verses": [
+            "2:163",
+            "2:255",
+            "3:2",
+            "3:18",
+            "3:62",
+            "5:73"
+          ]
+        },
+        {
+          "title": "Allah's Beautiful Names",
+          "verses": [
+            "7:180",
+            "17:110",
+            "20:8",
+            "59:22",
+            "59:23",
+            "59:24",
+            "112:1",
+            "112:2",
+            "112:3",
+            "112:4"
+          ]
+        },
+        {
+          "title": "Associating Partners with Allah",
+          "verses": [
+            "4:48",
+            "4:116",
+            "31:13",
+            "39:65"
+          ]
+        },
+        {
+          "title": "Belief in the Angels",
+          "verses": [
+            "2:177",
+            "2:285",
+            "4:136",
+            "2:98",
+            "35:1",
+            "66:6"
+          ]
+        },
+        {
+          "title": "Belief in the Books",
+          "verses": [
+            "2:4",
+            "2:91",
+            "2:121",
+            "2:213",
+            "3:7",
+            "4:136"
+          ]
+        },
+        {
+          "title": "Belief in the Messengers",
+          "verses": [
+            "4:136",
+            "4:152",
+            "4:150",
+            "24:62",
+            "48:9",
+            "49:15"
+          ]
+        },
+        {
+          "title": "Faith with Good Deeds",
+          "verses": [
+            "2:82",
+            "3:57",
+            "4:122",
+            "5:9",
+            "7:42",
+            "10:4"
+          ]
+        },
+        {
+          "title": "Who Are the Believers?",
+          "verses": [
+            "23:1",
+            "23:2",
+            "23:3",
+            "23:4",
+            "23:5",
+            "23:6",
+            "23:7",
+            "23:8",
+            "23:9",
+            "23:10",
+            "23:11",
+            "8:2",
+            "8:3",
+            "8:4",
+            "70:22",
+            "70:23",
+            "70:24",
+            "70:25",
+            "70:26",
+            "70:27",
+            "70:28",
+            "70:29",
+            "70:30",
+            "70:31",
+            "70:32",
+            "70:33",
+            "70:34",
+            "70:35"
+          ]
+        },
+        {
+          "title": "Jinn and Shaytan",
+          "verses": [
+            "51:56",
+            "55:15",
+            "72:1",
+            "72:2",
+            "7:27",
+            "18:50",
+            "6:112"
+          ]
+        },
+        {
+          "title": "Guidance and Misguidance",
+          "verses": [
+            "2:142",
+            "2:213",
+            "2:272",
+            "10:25",
+            "14:4",
+            "16:93"
+          ]
+        },
+        {
+          "title": "Hypocrisy",
+          "verses": [
+            "3:167",
+            "4:61",
+            "4:138",
+            "4:142",
+            "4:145",
+            "9:67"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "The Prophets and Their Stories",
+      "file": "prophets.json",
+      "entries": [
+        {
+          "title": "Adam",
+          "verses": [
+            "2:31",
+            "2:34",
+            "2:35",
+            "2:37",
+            "3:33",
+            "3:59"
+          ]
+        },
+        {
+          "title": "Nuh",
+          "verses": [
+            "7:59",
+            "10:71",
+            "11:25",
+            "11:36",
+            "23:23",
+            "71:1"
+          ]
+        },
+        {
+          "title": "Ibrahim",
+          "verses": [
+            "2:124",
+            "2:127",
+            "2:130",
+            "2:132",
+            "2:135",
+            "14:35"
+          ]
+        },
+        {
+          "title": "Musa",
+          "verses": [
+            "2:51",
+            "2:53",
+            "2:54",
+            "2:60",
+            "7:103",
+            "20:9"
+          ]
+        },
+        {
+          "title": "Isa",
+          "verses": [
+            "3:45",
+            "3:52",
+            "3:55",
+            "3:59",
+            "5:110",
+            "19:30"
+          ]
+        },
+        {
+          "title": "Yusuf",
+          "verses": [
+            "12:4",
+            "12:7",
+            "12:15",
+            "12:33",
+            "12:55",
+            "12:100"
+          ]
+        },
+        {
+          "title": "Muhammad",
+          "verses": [
+            "3:144",
+            "33:40",
+            "48:29",
+            "33:45",
+            "8:64",
+            "21:107"
+          ]
+        },
+        {
+          "title": "Ayyub, Yunus, Dawud and Sulayman",
+          "verses": [
+            "21:83",
+            "21:87",
+            "27:15",
+            "38:41",
+            "37:139",
+            "38:17"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Worship and Devotion",
+      "file": "worship-and-devotion.json",
+      "entries": [
+        {
+          "title": "Fasting",
+          "verses": [
+            "2:183",
+            "2:184",
+            "2:185",
+            "2:187",
+            "33:35",
+            "5:89"
+          ]
+        },
+        {
+          "title": "Zakat (Prescribed Alms)",
+          "verses": [
+            "2:43",
+            "2:110",
+            "2:177",
+            "2:277",
+            "9:60",
+            "98:5"
+          ]
+        },
+        {
+          "title": "Hajj and Pilgrimage",
+          "verses": [
+            "2:158",
+            "2:196",
+            "2:197",
+            "3:97",
+            "5:2",
+            "5:97"
+          ]
+        },
+        {
+          "title": "Remembrance (Dhikr)",
+          "verses": [
+            "2:152",
+            "13:28",
+            "3:191",
+            "2:198",
+            "2:203",
+            "3:135"
+          ]
+        },
+        {
+          "title": "Night Prayer",
+          "verses": [
+            "3:113",
+            "17:78",
+            "17:79",
+            "32:16",
+            "73:2",
+            "73:20"
+          ]
+        },
+        {
+          "title": "Calling upon Allah",
+          "verses": [
+            "2:186",
+            "7:55",
+            "7:56",
+            "40:60",
+            "72:18"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Family and Society",
+      "file": "family-and-society.json",
+      "entries": [
+        {
+          "title": "Marriage",
+          "verses": [
+            "2:221",
+            "2:235",
+            "4:3",
+            "4:22",
+            "4:23",
+            "4:24",
+            "30:21",
+            "4:19",
+            "4:21"
+          ]
+        },
+        {
+          "title": "Parents and Family (moved)",
+          "verses": [
+            "17:23",
+            "17:24",
+            "31:14",
+            "46:15",
+            "29:8",
+            "4:36",
+            "6:151",
+            "6:153"
+          ]
+        },
+        {
+          "title": "Children — a Trust and a Trial",
+          "verses": [
+            "2:233",
+            "8:28",
+            "17:31",
+            "18:46",
+            "34:37",
+            "64:15",
+            "31:13",
+            "31:15",
+            "31:16"
+          ]
+        },
+        {
+          "title": "Orphans and the Poor",
+          "verses": [
+            "2:83",
+            "2:177",
+            "2:215",
+            "2:220",
+            "4:2",
+            "4:10"
+          ]
+        },
+        {
+          "title": "Brotherhood and Unity",
+          "verses": [
+            "3:103",
+            "3:105",
+            "49:9",
+            "49:10",
+            "49:13",
+            "9:11"
+          ]
+        },
+        {
+          "title": "Divorce and Family Life",
+          "verses": [
+            "2:227",
+            "2:228",
+            "2:229",
+            "2:230",
+            "2:231",
+            "2:232"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Wealth and Honest Dealing",
+      "file": "wealth-and-honest-dealing.json",
+      "entries": [
+        {
+          "title": "Lawful Earning and Provision",
+          "verses": [
+            "2:168",
+            "5:4",
+            "5:5",
+            "5:88",
+            "8:69",
+            "16:114"
+          ]
+        },
+        {
+          "title": "Interest (Usury) Forbidden",
+          "verses": [
+            "2:275",
+            "2:276",
+            "2:278",
+            "3:130",
+            "4:161",
+            "30:39"
+          ]
+        },
+        {
+          "title": "Honest Measures and Weights",
+          "verses": [
+            "6:152",
+            "7:85",
+            "11:85",
+            "17:35",
+            "26:181",
+            "26:182"
+          ]
+        },
+        {
+          "title": "Debt and Contracts",
+          "verses": [
+            "2:282",
+            "2:283",
+            "5:1",
+            "9:60",
+            "4:11",
+            "4:12",
+            "2:280",
+            "2:281"
+          ]
+        },
+        {
+          "title": "Inheritance",
+          "verses": [
+            "4:7",
+            "4:8",
+            "4:11",
+            "4:12",
+            "4:33",
+            "4:176"
+          ]
+        },
+        {
+          "title": "Stinginess, Hoarding and Moderation",
+          "verses": [
+            "3:180",
+            "9:34",
+            "9:35",
+            "17:29",
+            "25:67",
+            "70:18"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Character and Manners",
+      "file": "character-and-manners.json",
+      "entries": [
+        {
+          "title": "Controlling Anger",
+          "verses": [
+            "3:134",
+            "42:37",
+            "25:63",
+            "7:154",
+            "9:15",
+            "7:150"
+          ]
+        },
+        {
+          "title": "Arrogance and Pride",
+          "verses": [
+            "2:34",
+            "4:172",
+            "7:13",
+            "7:36",
+            "17:37",
+            "31:18"
+          ]
+        },
+        {
+          "title": "Suspicion, Mockery and Backbiting",
+          "verses": [
+            "49:11",
+            "49:12",
+            "24:12",
+            "24:16",
+            "4:112",
+            "33:58"
+          ]
+        },
+        {
+          "title": "Keeping Promises and Trusts",
+          "verses": [
+            "2:40",
+            "2:177",
+            "3:76",
+            "17:34",
+            "23:8",
+            "70:32"
+          ]
+        },
+        {
+          "title": "Modesty",
+          "verses": [
+            "24:30",
+            "24:31",
+            "33:59",
+            "7:26",
+            "33:35",
+            "24:60"
+          ]
+        },
+        {
+          "title": "Envy",
+          "verses": [
+            "2:90",
+            "2:109",
+            "3:120",
+            "4:54",
+            "113:5"
+          ]
+        },
+        {
+          "title": "Sincerity and Intention",
+          "verses": [
+            "39:2",
+            "39:3",
+            "6:162",
+            "6:163",
+            "2:264",
+            "107:4",
+            "107:5",
+            "107:6",
+            "98:5"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "The Quran Itself",
+      "file": "quran-itself.json",
+      "entries": [
+        {
+          "title": "Sent Down as Guidance",
+          "verses": [
+            "2:185",
+            "12:3",
+            "25:32",
+            "42:7",
+            "76:23",
+            "97:1"
+          ]
+        },
+        {
+          "title": "A Light, a Healing and a Mercy",
+          "verses": [
+            "5:15",
+            "5:16",
+            "14:1",
+            "16:89",
+            "17:82",
+            "42:52"
+          ]
+        },
+        {
+          "title": "Reading and Reflecting",
+          "verses": [
+            "4:82",
+            "7:204",
+            "16:98",
+            "17:106",
+            "27:92",
+            "47:24"
+          ]
+        },
+        {
+          "title": "The Challenge — Produce One Like It",
+          "verses": [
+            "2:23",
+            "2:24",
+            "10:38",
+            "11:13",
+            "17:88",
+            "52:34"
+          ]
+        },
+        {
+          "title": "A Reminder for People Who Reflect",
+          "verses": [
+            "16:64",
+            "29:47",
+            "29:51",
+            "39:23",
+            "39:27",
+            "73:4"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Creation and the Signs of Allah",
+      "file": "creation-and-signs.json",
+      "entries": [
+        {
+          "title": "The Heavens and the Earth",
+          "verses": [
+            "6:1",
+            "7:54",
+            "10:3",
+            "11:7",
+            "14:19",
+            "14:32"
+          ]
+        },
+        {
+          "title": "Night and Day, Sun and Moon",
+          "verses": [
+            "6:13",
+            "14:33",
+            "16:12",
+            "17:12",
+            "21:33",
+            "24:44"
+          ]
+        },
+        {
+          "title": "Rain and Water",
+          "verses": [
+            "2:22",
+            "2:164",
+            "6:99",
+            "13:17",
+            "15:22",
+            "16:10"
+          ]
+        },
+        {
+          "title": "The Creation of Man",
+          "verses": [
+            "4:1",
+            "6:2",
+            "7:11",
+            "15:26",
+            "16:4",
+            "23:12"
+          ]
+        },
+        {
+          "title": "Signs for People Who Reflect",
+          "verses": [
+            "2:164",
+            "3:190",
+            "10:6",
+            "16:12",
+            "30:24",
+            "45:3"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Repentance and Allah's Mercy",
+      "file": "repentance-and-mercy.json",
+      "entries": [
+        {
+          "title": "Turning Back to Allah",
+          "verses": [
+            "2:37",
+            "2:160",
+            "3:89",
+            "4:16",
+            "4:17",
+            "25:71"
+          ]
+        },
+        {
+          "title": "Allah's Forgiveness",
+          "verses": [
+            "3:135",
+            "4:110",
+            "5:74",
+            "25:70",
+            "39:53",
+            "66:8"
+          ]
+        },
+        {
+          "title": "Never Despair of Allah's Mercy",
+          "verses": [
+            "12:87",
+            "15:56",
+            "30:36",
+            "39:53",
+            "41:49",
+            "42:28"
+          ]
+        },
+        {
+          "title": "Good Deeds Wipe Out Bad Deeds",
+          "verses": [
+            "8:29",
+            "11:114",
+            "25:70",
+            "29:7",
+            "46:16",
+            "64:9"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Trials and Steadfastness",
+      "file": "trials-and-steadfastness.json",
+      "entries": [
+        {
+          "title": "Trials as a Test",
+          "verses": [
+            "2:155",
+            "3:186",
+            "18:7",
+            "21:35",
+            "29:2",
+            "67:2"
+          ]
+        },
+        {
+          "title": "Ease After Hardship",
+          "verses": [
+            "2:214",
+            "2:286",
+            "65:2",
+            "65:7",
+            "94:5",
+            "94:6"
+          ]
+        },
+        {
+          "title": "Patience (moved)",
+          "verses": [
+            "2:153",
+            "2:155",
+            "3:200",
+            "16:127",
+            "31:17",
+            "39:10",
+            "103:3"
+          ]
+        },
+        {
+          "title": "Hope in Hardship (moved)",
+          "verses": [
+            "2:214",
+            "2:286",
+            "3:139",
+            "12:87",
+            "39:53",
+            "65:7",
+            "94:5",
+            "94:6"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Leadership, Justice and Society",
+      "file": "leadership-justice-society.json",
+      "entries": [
+        {
+          "title": "Justice (moved)",
+          "verses": [
+            "4:58",
+            "4:135",
+            "5:8",
+            "6:152",
+            "16:90",
+            "57:25"
+          ]
+        },
+        {
+          "title": "Trusts and Judging Fairly",
+          "verses": [
+            "4:58",
+            "8:27",
+            "23:8",
+            "33:72",
+            "70:32",
+            "2:283"
+          ]
+        },
+        {
+          "title": "Obedience to Allah, the Messenger and Authority",
+          "verses": [
+            "3:132",
+            "4:59",
+            "4:80",
+            "8:20",
+            "24:54",
+            "64:12"
+          ]
+        },
+        {
+          "title": "Consultation (Shura)",
+          "verses": [
+            "2:233",
+            "3:159",
+            "27:32",
+            "42:38"
+          ]
+        },
+        {
+          "title": "Peace and Treaties",
+          "verses": [
+            "2:208",
+            "4:90",
+            "8:58",
+            "8:61",
+            "9:4",
+            "9:7"
+          ]
+        }
+      ]
+    }
+  ],
+  "total": 84
+}
